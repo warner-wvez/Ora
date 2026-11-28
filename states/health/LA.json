@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-11-28T08:01:48Z",
+"checked_at": "2026-11-28T20:15:49Z",
 "cameras": 490,
 "counts": {
-"placeholder": 19
+"placeholder": 18
 },
 "status": {
 "https://511la.org/map/Cctv/156": "placeholder",
@@ -13,16 +13,15 @@
 "https://511la.org/map/Cctv/25": "placeholder",
 "https://511la.org/map/Cctv/250": "placeholder",
 "https://511la.org/map/Cctv/377": "placeholder",
-"https://511la.org/map/Cctv/38": "placeholder",
 "https://511la.org/map/Cctv/384": "placeholder",
 "https://511la.org/map/Cctv/398": "placeholder",
 "https://511la.org/map/Cctv/399": "placeholder",
 "https://511la.org/map/Cctv/400": "placeholder",
 "https://511la.org/map/Cctv/401": "placeholder",
 "https://511la.org/map/Cctv/420": "placeholder",
-"https://511la.org/map/Cctv/492": "placeholder",
 "https://511la.org/map/Cctv/58": "placeholder",
 "https://511la.org/map/Cctv/74": "placeholder",
+"https://511la.org/map/Cctv/79": "placeholder",
 "https://511la.org/map/Cctv/80": "placeholder"
 }
 }

@@ -6548,5 +6548,15 @@
   "sha": "5592ddeb9ca31612",
   "first_seen": "2026-11-28T08:18:00Z",
   "state": "WI"
+ },
+ "16788:b95f46f7c081": {
+  "sha": "852de3bc863e488c",
+  "first_seen": "2026-11-28T20:02:58Z",
+  "state": "CA"
+ },
+ "19860:b09750cef8e7": {
+  "sha": "9b17e1d0a699d14e",
+  "first_seen": "2026-11-28T20:15:49Z",
+  "state": "LA"
  }
 }

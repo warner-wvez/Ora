@@ -1,6 +1,15 @@
 {
-"checked_at": "2026-11-28T08:04:04Z",
+"checked_at": "2026-11-28T20:18:07Z",
 "cameras": 426,
-"counts": {},
-"status": {}
+"counts": {
+"frozen": 6
+},
+"status": {
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bull-Lake-628011-01-11-27-2026-1-15-5.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bull-Lake-628011-02-11-27-2026-6-45-3.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Flathead-River-628002-00-11-27-2026-8-15-1.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Flathead-River-628002-01-11-27-2026-8-0-1.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Flathead-River-628002-02-11-27-2026-8-0-1.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Flathead-River-628002-03-11-27-2026-8-0-1.jpg": "frozen"
+}
 }
