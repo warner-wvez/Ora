@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-11-28T20:03:32Z",
+"checked_at": "2026-11-29T07:25:57Z",
 "cameras": 1289,
 "counts": {
-"placeholder": 31,
-"frozen": 7
+"placeholder": 37,
+"frozen": 4
 },
 "status": {
 "https://cocam.carsprogram.org/Cellular/040E14160CAM1RHS-E.jpg": "placeholder",
@@ -14,9 +14,6 @@
 "https://cocam.carsprogram.org/Cellular/040E21905CAM1RHS-W.jpg": "placeholder",
 "https://cocam.carsprogram.org/Cellular/040E23460CAM1GP1-E.jpg": "placeholder",
 "https://cocam.carsprogram.org/Cellular/040E23460CAM1GP1-W.jpg": "placeholder",
-"https://cocam.carsprogram.org/Cellular/083S07030CAM1RHS-Flyover.jpg": "frozen",
-"https://cocam.carsprogram.org/Cellular/083S07030CAM1RHS-N.jpg": "frozen",
-"https://cocam.carsprogram.org/Cellular/083S07030CAM1RHS-S.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/149N05430CAM1RHS-N.jpg": "placeholder",
 "https://cocam.carsprogram.org/Cellular/149N05430CAM1RHS-S.jpg": "placeholder",
 "https://cocam.carsprogram.org/Cellular/149N05430CAM1RHS-W.jpg": "placeholder",
@@ -33,6 +30,13 @@
 "https://cocam.carsprogram.org/Douglas/46_Linc_Chambers-cotripNorth-DO-NOT-DELETE.jpg": "frozen",
 "https://cocam.carsprogram.org/Douglas/46_Linc_Chambers-cotripSouth-DO-NOT-DELETE.jpg": "frozen",
 "https://cocam.carsprogram.org/Douglas/46_Linc_Chambers-cotripWest-DO-NOT-DELETE.jpg": "frozen",
+"https://cocam.carsprogram.org/Snapshots/024E31320CAM2SEC.flv.png": "placeholder",
+"https://cocam.carsprogram.org/Snapshots/024E31845CAM1NEC.flv.png": "placeholder",
+"https://cocam.carsprogram.org/Snapshots/024E31965CAM1NEC.flv.png": "placeholder",
+"https://cocam.carsprogram.org/Snapshots/024W31455CAM1SWC.flv.png": "placeholder",
+"https://cocam.carsprogram.org/Snapshots/024W32010CAM1NWC.flv.png": "placeholder",
+"https://cocam.carsprogram.org/Snapshots/024W32085CAM1SWC.flv.png": "placeholder",
+"https://cocam.carsprogram.org/Snapshots/024W32255CAM1NWC.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/036E04795CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/036W04820CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/070E22650CAM1RP1.flv.png": "placeholder",
@@ -42,7 +46,6 @@
 "https://cocam.carsprogram.org/Snapshots/076W00320CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/076W00440CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/083N05425CAM1NEC.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/085N20530CAM1NEC.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/225S00995CAM1NWC.flv.png": "placeholder"
+"https://cocam.carsprogram.org/Snapshots/085N20530CAM1NEC.flv.png": "placeholder"
 }
 }
