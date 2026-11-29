@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-11-29T07:48:54Z",
+"checked_at": "2026-11-29T20:54:25Z",
 "cameras": 1123,
 "counts": {
 "frozen": 20,
@@ -7,12 +7,12 @@
 },
 "status": {
 "https://itscameras.dot.state.oh.us/images/CLE/CLE173-L.jpg": "frozen",
+"https://itscameras.dot.state.oh.us/images/CMH/CMH057-L.jpg": "offline",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH081.jpg": "frozen",
-"https://itscameras.dot.state.oh.us/images/CMH/Henderson-Kenny.jpg": "offline",
+"https://itscameras.dot.state.oh.us/images/CMH/I-270_at_Tuttle_Crossing_Blvd.jpg": "offline",
 "https://itscameras.dot.state.oh.us/images/CMH/I-70_at_Kelton_Ave.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/D09/SR-7_E_Huntington_Bridge.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/CCTV042a.jpg": "frozen",
-"https://itscameras.dot.state.oh.us/images/artimis/CCTV077a-L.jpg": "offline",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_Bach_Buxton.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-28_at_I-275_NB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/joseph227.jpg": "frozen",
