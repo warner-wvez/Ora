@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-11-29T20:42:23Z",
+"checked_at": "2026-11-30T08:26:52Z",
 "cameras": 1251,
 "counts": {
 "offline": 133,
-"frozen": 2
+"frozen": 12
 },
 "status": {
 "https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/80TV196hd.jpeg": "offline",
@@ -11,6 +11,8 @@
 "https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/crtv04hd.jpeg": "offline",
 "https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/crtv07qhd.jpeg": "offline",
 "https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/crtv11hd.jpeg": "frozen",
+"https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/crtv19hb.jpeg": "frozen",
+"https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/crtv19qhb.jpeg": "frozen",
 "https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/crtv47hd.jpeg": "offline",
 "https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/crtv48hd.jpeg": "offline",
 "https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/crtv60qhd.jpeg": "frozen",
@@ -61,6 +63,7 @@
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_14-05.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_2-01.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_40-02.jpg": "offline",
+"https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_50-03.jpg": "frozen",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_52-03.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_6-01.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_7-00.jpg": "offline",
@@ -107,6 +110,13 @@
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_40-03.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_40-04.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_43-05.jpg": "offline",
+"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_50-00.jpg": "frozen",
+"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_50-01.jpg": "frozen",
+"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_50-02.jpg": "frozen",
+"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_50-04.jpg": "frozen",
+"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_50-05.jpg": "frozen",
+"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_50-06.jpg": "frozen",
+"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_50-07.jpg": "frozen",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_52-00.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_52-01.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_52-02.jpg": "offline",

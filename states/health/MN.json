@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-11-29T20:46:53Z",
+"checked_at": "2026-11-30T08:31:24Z",
 "cameras": 1916,
 "counts": {
 "offline": 47,
-"frozen": 16
+"frozen": 17
 },
 "status": {
 "https://public.carsprogram.org/cameras/MN/C051": "offline",
@@ -25,12 +25,12 @@
 "https://public.carsprogram.org/cameras/MN/C30053": "offline",
 "https://public.carsprogram.org/cameras/MN/C30060": "offline",
 "https://public.carsprogram.org/cameras/MN/C30061": "offline",
-"https://public.carsprogram.org/cameras/MN/C30116": "offline",
 "https://public.carsprogram.org/cameras/MN/C30149": "offline",
 "https://public.carsprogram.org/cameras/MN/C30153": "offline",
 "https://public.carsprogram.org/cameras/MN/C30215": "offline",
 "https://public.carsprogram.org/cameras/MN/C30216": "offline",
-"https://public.carsprogram.org/cameras/MN/C30248": "offline",
+"https://public.carsprogram.org/cameras/MN/C30231": "offline",
+"https://public.carsprogram.org/cameras/MN/C30264": "offline",
 "https://public.carsprogram.org/cameras/MN/C30271": "offline",
 "https://public.carsprogram.org/cameras/MN/C30298-v5": "offline",
 "https://public.carsprogram.org/cameras/MN/C30314": "offline",
@@ -40,6 +40,7 @@
 "https://public.carsprogram.org/cameras/MN/C30537": "offline",
 "https://public.carsprogram.org/cameras/MN/C30541": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30545": "frozen",
+"https://public.carsprogram.org/cameras/MN/C30557": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30582": "offline",
 "https://public.carsprogram.org/cameras/MN/C30617": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30659": "offline",

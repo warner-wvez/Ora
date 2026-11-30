@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-11-29T20:44:29Z",
+"checked_at": "2026-11-30T08:29:31Z",
 "cameras": 3636,
 "counts": {
-"placeholder": 554,
-"frozen": 61,
+"placeholder": 550,
+"frozen": 56,
 "offline": 12
 },
 "status": {
@@ -264,7 +264,6 @@
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_EB_Pioneer_4078329_-8960249_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_EB_Pioneer_4078329_-8960249_1_S.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_EB_Pioneer_4078329_-8960249_1_W.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_EB_US-150_4073261_-8961285_1_N.jpg": "frozen",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_NB_I-74_4069272_-8958489_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_NB_IL-40_4083438_-8961798_1_E.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_NB_IL-40_4083438_-8961798_1_W.jpg": "placeholder",
@@ -285,10 +284,6 @@
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_SB_Sheridan_4071047_-8960353_1_W.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_SEB_I-474_4063532_-8962302_1_E.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_SEB_I-474_4063532_-8962302_1_W.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_SEB_I-74_4082706_-8987024_1_E.jpg": "frozen",
-"https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_SEB_I-74_4082706_-8987024_1_N.jpg": "frozen",
-"https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_SEB_I-74_4082706_-8987024_1_S.jpg": "frozen",
-"https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_SEB_I-74_4082706_-8987024_1_W.jpg": "frozen",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_SWB_Washington_4068099_-8960427_1_E.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_SWB_Washington_4068099_-8960427_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Peoria_SWB_Washington_4068099_-8960427_1_S.jpg": "placeholder",
@@ -629,10 +624,6 @@
 "https://www.lakecountypassage.com/snapshots/US_12_@_Volo_Village_Rd_(Wireless)_cctv_East_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_Volo_Village_Rd_(Wireless)_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_Volo_Village_Rd_(Wireless)_cctv_South_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/US_12_@_Volo_Village_Rd_(Wireless)_cctv_West_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/Wilson_@_Nippersink_cctv_East_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/Wilson_@_Nippersink_cctv_North_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/Wilson_@_Nippersink_cctv_South_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/Wilson_@_Nippersink_cctv_West_Leg.jpg": "placeholder"
+"https://www.lakecountypassage.com/snapshots/US_12_@_Volo_Village_Rd_(Wireless)_cctv_West_Leg.jpg": "placeholder"
 }
 }
