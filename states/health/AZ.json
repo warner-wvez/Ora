@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-11-30T08:14:43Z",
+"checked_at": "2026-12-01T01:58:55Z",
 "cameras": 678,
 "counts": {
-"placeholder": 88
+"placeholder": 87
 },
 "status": {
 "https://az511.com/map/Cctv/1010": "placeholder",
@@ -91,7 +91,6 @@
 "https://az511.com/map/Cctv/899": "placeholder",
 "https://az511.com/map/Cctv/903": "placeholder",
 "https://az511.com/map/Cctv/939": "placeholder",
-"https://az511.com/map/Cctv/943": "placeholder",
-"https://az511.com/map/Cctv/951": "placeholder"
+"https://az511.com/map/Cctv/943": "placeholder"
 }
 }
