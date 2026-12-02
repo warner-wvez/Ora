@@ -1,6 +1,11 @@
 {
-"checked_at": "2026-12-01T02:12:24Z",
+"checked_at": "2026-12-02T02:34:10Z",
 "cameras": 713,
-"counts": {},
-"status": {}
+"counts": {
+"placeholder": 2
+},
+"status": {
+"https://public.carsprogram.org/cameras/IN/INDOT_433_rdt4TgM4Lr8GMzSK.flv.png": "placeholder",
+"https://public.carsprogram.org/cameras/IN/INDOT_767_CdRQl2I2XGEbwFZg.flv.png": "placeholder"
+}
 }

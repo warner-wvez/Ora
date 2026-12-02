@@ -1,9 +1,10 @@
 {
-"checked_at": "2026-12-01T02:00:54Z",
+"checked_at": "2026-12-02T02:20:37Z",
 "cameras": 3300,
 "counts": {
-"offline": 4,
-"frozen": 5
+"offline": 5,
+"frozen": 5,
+"placeholder": 3
 },
 "status": {
 "https://cwwp2.dot.ca.gov/data/d1/cctv/image/us101eureka4thhlookingnorthcxxx/us101eureka4thhlookingnorthcxxx.jpg": "offline",
@@ -11,8 +12,12 @@
 "https://cwwp2.dot.ca.gov/data/d3/cctv/image/hwy99ateeatonrd1/hwy99ateeatonrd1.jpg": "offline",
 "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tv975i80e80manuelcampospkwy/tv975i80e80manuelcampospkwy.jpg": "frozen",
 "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvb23i880highstreet/tvb23i880highstreet.jpg": "frozen",
+"https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvd22i80sfobblowerdecksterlingonramp/tvd22i80sfobblowerdecksterlingonramp.jpg": "offline",
 "https://cwwp2.dot.ca.gov/data/d6/cctv/image/fre168atfloradoraave/fre168atfloradoraave.jpg": "frozen",
 "https://cwwp2.dot.ca.gov/data/d6/cctv/image/fre99atshieldsave/fre99atshieldsave.jpg": "frozen",
+"https://cwwp2.dot.ca.gov/data/d7/cctv/image/i405371w105tos405tent/i405371w105tos405tent.jpg": "placeholder",
+"https://cwwp2.dot.ca.gov/data/d7/cctv/image/i405373w105tos405loc3/i405373w105tos405loc3.jpg": "placeholder",
+"https://cwwp2.dot.ca.gov/data/d7/cctv/image/i405375w105tos405loc5/i405375w105tos405loc5.jpg": "placeholder",
 "https://cwwp2.dot.ca.gov/data/d8/cctv/image/i1529805misorainbowvalleytruckinspectionstation/i1529805misorainbowvalleytruckinspectionstation.jpg": "offline",
 "https://cwwp2.dot.ca.gov/data/d8/cctv/image/sr60496wowlcparkway/sr60496wowlcparkway.jpg": "offline"
 }

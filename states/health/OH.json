@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-01T02:23:15Z",
+"checked_at": "2026-12-02T02:44:04Z",
 "cameras": 1126,
 "counts": {
 "frozen": 23,
-"offline": 1,
+"offline": 3,
 "placeholder": 2
 },
 "status": {
@@ -16,12 +16,13 @@
 "https://itscameras.dot.state.oh.us/images/artimis/CCTV083a.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/Liberty_Way_at_I-75NB_Ramp.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_Bach_Buxton.jpg": "frozen",
+"https://itscameras.dot.state.oh.us/images/artimis/SR-125_at_I-275_SB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-28_at_I-275_NB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CLE/CCTV3135.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CLE/CCTV6085.jpg": "frozen",
-"https://itscameras.dot.state.oh.us:443/images/CLE/CLE024-L.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CMH/CCTV2191.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CMH/I-70 at MM 88.jpg": "frozen",
+"https://itscameras.dot.state.oh.us:443/images/CMH/Summit-5th.jpg": "offline",
 "https://itscameras.dot.state.oh.us:443/images/D03/D03-033.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05-037.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/3rd_CWB.jpg": "frozen",
@@ -31,6 +32,7 @@
 "https://itscameras.dot.state.oh.us:443/images/artimis/SR-125_Thriftway.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/SR-125_Waterford.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/cmh/DublinGranville-MapleCanyon.jpg": "placeholder",
+"https://itscameras.dot.state.oh.us:443/images/cmh/FCEO-Stelzer-Johnstown.jpg": "offline",
 "https://itscameras.dot.state.oh.us:443/images/cmh/PolarisPkwy-Sancus.jpg": "placeholder",
 "https://itscameras.dot.state.oh.us:443/images/toledo/SR2-WB-EastSign.jpg": "offline"
 }
