@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-04T08:07:10Z",
+"checked_at": "2026-12-04T21:08:48Z",
 "cameras": 3636,
 "counts": {
-"placeholder": 784,
-"frozen": 25,
+"placeholder": 786,
+"frozen": 26,
 "offline": 12
 },
 "status": {
@@ -117,6 +117,7 @@
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_Harrison_4187398_-8765090_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_I-190_4198302_-8785886_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_I-290_4186930_-8788490_1_NONE.jpg": "placeholder",
+"https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_I-55_4176052_-8788413_1_NONE.jpg": "frozen",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_Van-Buren_4187650_-8764425_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_NB_I-290_4204000_-8803040_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_NB_I-90_4184335_-8763073_1_NONE.jpg": "placeholder",
@@ -745,6 +746,8 @@
 "https://www.lakecountypassage.com/snapshots/Bonner_@_Darrell_(Wireless)_cctv_East_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/Bonner_@_Darrell_(Wireless)_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/Bonner_@_Darrell_(Wireless)_cctv_South_Leg.jpg": "placeholder",
+"https://www.lakecountypassage.com/snapshots/Butrick_@_Glen_Flora_cctv_East_Leg.jpg": "placeholder",
+"https://www.lakecountypassage.com/snapshots/Butrick_@_Glen_Flora_cctv_West_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/Cedar_Lake_@_Monaville_(Cellular)_cctv_North_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/Cedar_Lake_@_Monaville_(Cellular)_cctv_South_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/Deep_Lake_@_Grass_Lake_(Wireless)_cctv_East_Leg.jpg": "frozen",

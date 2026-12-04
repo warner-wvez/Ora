@@ -1,13 +1,6 @@
 {
-"checked_at": "2026-12-04T08:10:25Z",
-"cameras": 422,
-"counts": {
-"frozen": 4
-},
-"status": {
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Avon-North-267007-00-12-2-2026-3-30-20.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Avon-North-267007-01-12-2-2026-3-30-20.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Avon-North-267007-02-12-2-2026-3-30-20.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Avon-North-267007-03-12-2-2026-3-30-20.jpg": "frozen"
-}
+"checked_at": "2026-12-04T21:12:58Z",
+"cameras": 418,
+"counts": {},
+"status": {}
 }

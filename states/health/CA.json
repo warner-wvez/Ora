@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-04T07:56:13Z",
+"checked_at": "2026-12-04T20:56:57Z",
 "cameras": 3300,
 "counts": {
 "offline": 5,
-"frozen": 6
+"frozen": 7
 },
 "status": {
 "https://cwwp2.dot.ca.gov/data/d1/cctv/image/us101eureka4thhlookingnorthcxxx/us101eureka4thhlookingnorthcxxx.jpg": "offline",
@@ -14,6 +14,7 @@
 "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvd22i80sfobblowerdecksterlingonramp/tvd22i80sfobblowerdecksterlingonramp.jpg": "offline",
 "https://cwwp2.dot.ca.gov/data/d6/cctv/image/fre168atfloradoraave/fre168atfloradoraave.jpg": "frozen",
 "https://cwwp2.dot.ca.gov/data/d6/cctv/image/fre99atshieldsave/fre99atshieldsave.jpg": "frozen",
+"https://cwwp2.dot.ca.gov/data/d7/cctv/image/i547alamedast/i547alamedast.jpg": "frozen",
 "https://cwwp2.dot.ca.gov/data/d8/cctv/image/i1024westsideriverside/i1024westsideriverside.jpg": "frozen",
 "https://cwwp2.dot.ca.gov/data/d8/cctv/image/i1529805misorainbowvalleytruckinspectionstation/i1529805misorainbowvalleytruckinspectionstation.jpg": "offline",
 "https://cwwp2.dot.ca.gov/data/d8/cctv/image/sr60496wowlcparkway/sr60496wowlcparkway.jpg": "offline"
