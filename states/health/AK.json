@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-03T07:09:49Z",
+"checked_at": "2026-12-04T07:53:44Z",
 "cameras": 672,
 "counts": {
-"placeholder": 125
+"placeholder": 127
 },
 "status": {
 "https://511.alaska.gov/map/Cctv/1": "placeholder",
@@ -109,6 +109,7 @@
 "https://511.alaska.gov/map/Cctv/421": "placeholder",
 "https://511.alaska.gov/map/Cctv/422": "placeholder",
 "https://511.alaska.gov/map/Cctv/423": "placeholder",
+"https://511.alaska.gov/map/Cctv/426": "placeholder",
 "https://511.alaska.gov/map/Cctv/452": "placeholder",
 "https://511.alaska.gov/map/Cctv/456": "placeholder",
 "https://511.alaska.gov/map/Cctv/473": "placeholder",
@@ -128,6 +129,7 @@
 "https://511.alaska.gov/map/Cctv/76": "placeholder",
 "https://511.alaska.gov/map/Cctv/77": "placeholder",
 "https://511.alaska.gov/map/Cctv/78": "placeholder",
+"https://511.alaska.gov/map/Cctv/79": "placeholder",
 "https://511.alaska.gov/map/Cctv/8": "placeholder",
 "https://511.alaska.gov/map/Cctv/91": "placeholder"
 }

@@ -1,15 +1,17 @@
 {
-"checked_at": "2026-12-03T07:23:52Z",
+"checked_at": "2026-12-04T08:05:24Z",
 "cameras": 730,
 "counts": {
-"placeholder": 6
+"placeholder": 8
 },
 "status": {
-"https://511.idaho.gov/map/Cctv/1315": "placeholder",
 "https://511.idaho.gov/map/Cctv/612": "placeholder",
 "https://511.idaho.gov/map/Cctv/613": "placeholder",
 "https://511.idaho.gov/map/Cctv/614": "placeholder",
 "https://511.idaho.gov/map/Cctv/638": "placeholder",
+"https://511.idaho.gov/map/Cctv/675": "placeholder",
+"https://511.idaho.gov/map/Cctv/676": "placeholder",
+"https://511.idaho.gov/map/Cctv/677": "placeholder",
 "https://511.idaho.gov/map/Cctv/795": "placeholder"
 }
 }

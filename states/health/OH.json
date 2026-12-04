@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-03T07:34:52Z",
+"checked_at": "2026-12-04T08:16:15Z",
 "cameras": 1126,
 "counts": {
-"frozen": 23,
-"offline": 2,
+"frozen": 26,
+"offline": 1,
 "placeholder": 2
 },
 "status": {
@@ -17,6 +17,7 @@
 "https://itscameras.dot.state.oh.us/images/artimis/CCTV083a.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/Liberty_Way_at_I-75NB_Ramp.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_Bach_Buxton.jpg": "frozen",
+"https://itscameras.dot.state.oh.us/images/artimis/SR-125_at_I-275_SB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-28_at_I-275_NB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CLE/CCTV3135.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CLE/CCTV6085.jpg": "frozen",
@@ -24,6 +25,8 @@
 "https://itscameras.dot.state.oh.us:443/images/CMH/I-70 at MM 88.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D03/D03-033.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05-037.jpg": "frozen",
+"https://itscameras.dot.state.oh.us:443/images/D05/SR-37_at_SR-16_Columbus Rd.jpg": "frozen",
+"https://itscameras.dot.state.oh.us:443/images/D10/D10-004.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/3rd_CWB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/CCTV4169.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/CCTV4190.jpg": "frozen",
@@ -32,7 +35,6 @@
 "https://itscameras.dot.state.oh.us:443/images/artimis/SR-125_Waterford.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/cmh/DublinGranville-MapleCanyon.jpg": "placeholder",
 "https://itscameras.dot.state.oh.us:443/images/cmh/PolarisPkwy-Sancus.jpg": "placeholder",
-"https://itscameras.dot.state.oh.us:443/images/toledo/SR2-EB-WestSign.jpg": "offline",
 "https://itscameras.dot.state.oh.us:443/images/toledo/SR2-WB-EastSign.jpg": "offline"
 }
 }

@@ -1,17 +1,13 @@
 {
-"checked_at": "2026-12-03T07:29:28Z",
-"cameras": 426,
+"checked_at": "2026-12-04T08:10:25Z",
+"cameras": 422,
 "counts": {
-"offline": 4,
-"frozen": 3
+"frozen": 4
 },
 "status": {
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Coalwood-563009-00-11-30-2026-22-0-5.jpg": "offline",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Coalwood-563009-01-11-30-2026-22-15-2.jpg": "offline",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Coalwood-563009-02-11-30-2026-22-15-2.jpg": "offline",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Coalwood-563009-03-11-30-2026-22-0-5.jpg": "offline",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Lindsay-Divide-302002-00-12-2-2026-0-0-22.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Lindsay-Divide-302002-01-12-2-2026-0-0-22.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Lindsay-Divide-302002-02-12-2-2026-0-15-18.jpg": "frozen"
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Avon-North-267007-00-12-2-2026-3-30-20.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Avon-North-267007-01-12-2-2026-3-30-20.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Avon-North-267007-02-12-2-2026-3-30-20.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Avon-North-267007-03-12-2-2026-3-30-20.jpg": "frozen"
 }
 }
