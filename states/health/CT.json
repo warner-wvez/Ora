@@ -1,14 +1,15 @@
 {
-"checked_at": "2026-12-04T20:57:54Z",
+"checked_at": "2026-12-05T07:45:02Z",
 "cameras": 347,
 "counts": {
-"placeholder": 5
+"placeholder": 6
 },
 "status": {
 "https://ctroads.org/map/Cctv/356": "placeholder",
 "https://ctroads.org/map/Cctv/546": "placeholder",
 "https://ctroads.org/map/Cctv/601": "placeholder",
 "https://ctroads.org/map/Cctv/611": "placeholder",
+"https://ctroads.org/map/Cctv/616": "placeholder",
 "https://ctroads.org/map/Cctv/622": "placeholder"
 }
 }

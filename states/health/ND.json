@@ -1,12 +1,17 @@
 {
-"checked_at": "2026-12-04T21:16:08Z",
+"checked_at": "2026-12-05T08:04:05Z",
 "cameras": 814,
 "counts": {
 "offline": 7,
-"placeholder": 16
+"placeholder": 21
 },
 "status": {
 "https://www.dot.nd.gov/travel-info/cameras/I29RP68.237Fargo19th&40thAveNPavement.jpg": "offline",
+"https://www.dot.nd.gov/travel-info/cameras/I29RP69.375Fargo40thAveNEast.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/I29RP69.375Fargo40thAveNNorth.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/I29RP69.375Fargo40thAveNPavement.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/I29RP69.375Fargo40thAveNSouth.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/I29RP69.375Fargo40thAveNWest.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/I94MileRP213TappenWest.jpg": "offline",
 "https://www.dot.nd.gov/travel-info/cameras/I94RP213TappenCenter.jpg": "offline",
 "https://www.dot.nd.gov/travel-info/cameras/I94RP213TappenEast.jpg": "offline",

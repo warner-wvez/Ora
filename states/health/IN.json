@@ -1,17 +1,15 @@
 {
-"checked_at": "2026-12-04T21:09:11Z",
+"checked_at": "2026-12-05T07:58:29Z",
 "cameras": 713,
 "counts": {
-"placeholder": 8
+"placeholder": 6
 },
 "status": {
-"https://public.carsprogram.org/cameras/IN/INDOT_1077_BkYprFloQxzNQ5iH.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_128_5etPzuqV-JHEsW1_.flv.png": "placeholder",
-"https://public.carsprogram.org/cameras/IN/INDOT_188_jt3Y85WlDSsiCoqN.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_433_rdt4TgM4Lr8GMzSK.flv.png": "placeholder",
+"https://public.carsprogram.org/cameras/IN/INDOT_647_f-ppRKQJFjUH1gYHu.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_660_5TGavP-tAC0Is_sn.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_733_5LlEtYm0EkNmPsFc.flv.png": "placeholder",
-"https://public.carsprogram.org/cameras/IN/INDOT_767_CdRQl2I2XGEbwFZg.flv.png": "placeholder",
-"https://public.carsprogram.org/cameras/IN/INDOT_79_41j6mZks_E8JmE2I.flv.png": "placeholder"
+"https://public.carsprogram.org/cameras/IN/INDOT_767_CdRQl2I2XGEbwFZg.flv.png": "placeholder"
 }
 }
