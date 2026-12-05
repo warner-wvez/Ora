@@ -6628,5 +6628,20 @@
   "sha": "360fabb6ef6b18eb",
   "first_seen": "2026-12-05T07:59:14Z",
   "state": "LA"
+ },
+ "32413:8e89863564da": {
+  "sha": "9b291789b0095b0b",
+  "first_seen": "2026-12-05T20:40:29Z",
+  "state": "ID"
+ },
+ "17767:2b5b911de689": {
+  "sha": "ec2b081fd45eeb67",
+  "first_seen": "2026-12-05T20:43:04Z",
+  "state": "LA"
+ },
+ "2086:21b1e0e96a26": {
+  "sha": "fbd6c85c3fd5cbc5",
+  "first_seen": "2026-12-05T20:51:35Z",
+  "state": "NY"
  }
 }
