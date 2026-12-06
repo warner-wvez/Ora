@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-05T20:48:36Z",
+"checked_at": "2026-12-06T07:48:29Z",
 "cameras": 814,
 "counts": {
 "offline": 7,
-"placeholder": 25
+"placeholder": 21
 },
 "status": {
 "https://www.dot.nd.gov/travel-info/cameras/I29RP68.237Fargo19th&40thAveNPavement.jpg": "offline",
@@ -16,10 +16,6 @@
 "https://www.dot.nd.gov/travel-info/cameras/I94RP213TappenCenter.jpg": "offline",
 "https://www.dot.nd.gov/travel-info/cameras/I94RP213TappenEast.jpg": "offline",
 "https://www.dot.nd.gov/travel-info/cameras/I94RP213TappenPavement.jpg": "offline",
-"https://www.dot.nd.gov/travel-info/cameras/I94RP70Greenrivercenter.jpg": "placeholder",
-"https://www.dot.nd.gov/travel-info/cameras/I94RP70Greenrivereast.jpg": "placeholder",
-"https://www.dot.nd.gov/travel-info/cameras/I94RP70Greenriverpavement.jpg": "placeholder",
-"https://www.dot.nd.gov/travel-info/cameras/I94RP70Greenriverwest.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/ND16RP117.5TrottersCenter.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/ND16RP117.5TrottersNorth.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/ND16RP117.5TrottersPavement.jpg": "placeholder",

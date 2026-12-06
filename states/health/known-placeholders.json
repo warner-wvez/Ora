@@ -6643,5 +6643,20 @@
   "sha": "fbd6c85c3fd5cbc5",
   "first_seen": "2026-12-05T20:51:35Z",
   "state": "NY"
+ },
+ "16797:6ff68156b5d7": {
+  "sha": "f3d2a6cccb450b94",
+  "first_seen": "2026-12-06T07:31:01Z",
+  "state": "CA"
+ },
+ "32420:02cfb05350cb": {
+  "sha": "5aeedfa1a27ffc3f",
+  "first_seen": "2026-12-06T07:41:01Z",
+  "state": "ID"
+ },
+ "13669:9bed0da102a2": {
+  "sha": "b4a9ef0fab363417",
+  "first_seen": "2026-12-06T07:43:15Z",
+  "state": "LA"
  }
 }

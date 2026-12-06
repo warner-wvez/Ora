@@ -1,15 +1,14 @@
 {
-"checked_at": "2026-12-05T20:51:56Z",
+"checked_at": "2026-12-06T07:51:10Z",
 "cameras": 1126,
 "counts": {
-"frozen": 26,
+"frozen": 25,
 "offline": 1,
 "placeholder": 2
 },
 "status": {
 "https://itscameras.dot.state.oh.us/images/CLE/CLE072.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CLE/CLE173-L.jpg": "frozen",
-"https://itscameras.dot.state.oh.us/images/CLE/CLE6073.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH080.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH081.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/I-70_at_Kelton_Ave.jpg": "frozen",
