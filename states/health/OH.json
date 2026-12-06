@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-06T07:51:10Z",
+"checked_at": "2026-12-06T20:59:38Z",
 "cameras": 1126,
 "counts": {
-"frozen": 25,
-"offline": 1,
+"frozen": 28,
+"offline": 2,
 "placeholder": 2
 },
 "status": {
@@ -13,9 +13,11 @@
 "https://itscameras.dot.state.oh.us/images/CMH/CMH081.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/I-70_at_Kelton_Ave.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/I-70_at_Wilson_Rd.jpg": "frozen",
+"https://itscameras.dot.state.oh.us/images/D01/CCTV013.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/D09/SR-7_E_Huntington_Bridge.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/CCTV042a.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/CCTV083a.jpg": "frozen",
+"https://itscameras.dot.state.oh.us/images/artimis/CCTV4097.jpg": "offline",
 "https://itscameras.dot.state.oh.us/images/artimis/Liberty_Way_at_I-75NB_Ramp.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_Bach_Buxton.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-28_at_I-275_NB.jpg": "frozen",
@@ -24,6 +26,8 @@
 "https://itscameras.dot.state.oh.us:443/images/CLE/CCTV6085.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CMH/CCTV2191.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CMH/I-70 at MM 88.jpg": "frozen",
+"https://itscameras.dot.state.oh.us:443/images/D01/I-75_at_US-224.jpg": "frozen",
+"https://itscameras.dot.state.oh.us:443/images/D01/I-75_at_US-68_SR-15.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D03/D03-033.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05-037.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/3rd_CWB.jpg": "frozen",

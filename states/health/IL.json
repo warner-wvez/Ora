@@ -1,10 +1,10 @@
 {
-"checked_at": "2026-12-06T07:42:09Z",
+"checked_at": "2026-12-06T20:51:13Z",
 "cameras": 3636,
 "counts": {
 "placeholder": 804,
-"frozen": 24,
-"offline": 12
+"offline": 13,
+"frozen": 29
 },
 "status": {
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_EB_75th_4175220_-8795443_1_E.jpg": "placeholder",
@@ -51,6 +51,7 @@
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_NWB_I-88_4180840_-8816710_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_NWB_I-88_4180840_-8816710_1_S.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_NWB_I-88_4180840_-8816710_1_W.jpg": "placeholder",
+"https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SB_Bartlett_4197350_-8818380_1_N.jpg": "offline",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SB_County-Farm_4186603_-8814337_1_E.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SB_County-Farm_4186603_-8814337_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SB_County-Farm_4186603_-8814337_1_S.jpg": "placeholder",
@@ -448,6 +449,10 @@
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Tazewell_SWB_IL-116_4066649_-8958004_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Tazewell_SWB_IL-116_4066649_-8958004_1_S.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Tazewell_SWB_IL-116_4066649_-8958004_1_W.jpg": "placeholder",
+"https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Tazewell_SWB_IL-29_4055313_-8966319_1_E.jpg": "frozen",
+"https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Tazewell_SWB_IL-29_4055313_-8966319_1_N.jpg": "frozen",
+"https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Tazewell_SWB_IL-29_4055313_-8966319_1_S.jpg": "frozen",
+"https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Tazewell_SWB_IL-29_4055313_-8966319_1_W.jpg": "frozen",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Tazewell_SWB_IL-29_4065816_-8959392_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Tazewell_SWB_IL-29_4065816_-8959392_1_S.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_4_Tazewell_SWB_IL-29_4065816_-8959392_1_W.jpg": "placeholder",
@@ -730,6 +735,7 @@
 "https://cctv.travelmidwest.com/snapshots/IL-KANECOUNTY_1_Kane_NB_Randall_4213579_-8833533_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-KANECOUNTY_1_Kane_NB_Randall_4214679_-8833554_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-KANECOUNTY_1_Kane_NEB_I-88_4179652_-8837527_1_NONE.jpg": "placeholder",
+"https://cctv.travelmidwest.com/snapshots/IL-KANECOUNTY_1_Kane_SB_Huntley_4213971_-8834572_1_NONE.jpg": "frozen",
 "https://cctv.travelmidwest.com/snapshots/IL-KANECOUNTY_1_Kane_SB_IL-31_4186411_-8831384_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-KANECOUNTY_1_Kane_SB_Kirk_4182435_-8827990_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-KANECOUNTY_1_Kane_SB_Orchard_4179317_-8837569_1_NONE.jpg": "placeholder",

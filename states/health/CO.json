@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-06T07:31:34Z",
+"checked_at": "2026-12-06T20:38:15Z",
 "cameras": 1276,
 "counts": {
 "frozen": 36,
-"placeholder": 20
+"placeholder": 19
 },
 "status": {
 "https://cocam.carsprogram.org/Cellular/001E00000CAM1POR-N.jpg": "frozen",
@@ -56,9 +56,8 @@
 "https://cocam.carsprogram.org/Douglas/46_Linc_Chambers-cotripNorth-DO-NOT-DELETE.jpg": "frozen",
 "https://cocam.carsprogram.org/Douglas/46_Linc_Chambers-cotripSouth-DO-NOT-DELETE.jpg": "frozen",
 "https://cocam.carsprogram.org/Douglas/46_Linc_Chambers-cotripWest-DO-NOT-DELETE.jpg": "frozen",
-"https://cocam.carsprogram.org/Snapshots/025S02685CAM1RHS.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/025S03045CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/025S21950CAM1RHS.flv.png": "placeholder",
+"https://cocam.carsprogram.org/Snapshots/070E30230CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/070W30435CAM1RP1.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/083N05425CAM1NEC.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/085N20530CAM1NEC.flv.png": "placeholder"
