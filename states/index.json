@@ -148,7 +148,7 @@
  "CO": {
   "name": "Colorado",
   "file": "states/CO.json",
-  "count": 993,
+  "count": 1001,
   "center": [
    -105.5,
    39.0
@@ -159,7 +159,7 @@
  "IA": {
   "name": "Iowa",
   "file": "states/IA.json",
-  "count": 852,
+  "count": 849,
   "center": [
    -93.5,
    42.0
@@ -170,7 +170,7 @@
  "NE": {
   "name": "Nebraska",
   "file": "states/NE.json",
-  "count": 343,
+  "count": 358,
   "center": [
    -99.8,
    41.5
@@ -181,7 +181,7 @@
  "IN": {
   "name": "Indiana",
   "file": "states/IN.json",
-  "count": 784,
+  "count": 788,
   "center": [
    -86.3,
    39.9
@@ -192,7 +192,7 @@
  "KS": {
   "name": "Kansas",
   "file": "states/KS.json",
-  "count": 612,
+  "count": 614,
   "center": [
    -98.3,
    38.5
@@ -225,7 +225,7 @@
  "OR": {
   "name": "Oregon",
   "file": "states/OR.json",
-  "count": 1182,
+  "count": 1174,
   "center": [
    -120.5,
    44.0
@@ -247,7 +247,7 @@
  "OH": {
   "name": "Ohio",
   "file": "states/OH.json",
-  "count": 1126,
+  "count": 1127,
   "center": [
    -82.8,
    40.3
@@ -381,7 +381,7 @@
  "AR": {
   "name": "Arkansas",
   "file": "states/AR.json",
-  "count": 533,
+  "count": 536,
   "center": [
    -92.4,
    34.8
@@ -425,7 +425,7 @@
  "AL": {
   "name": "Alabama",
   "file": "states/AL.json",
-  "count": 647,
+  "count": 634,
   "center": [
    -86.8,
    32.8
@@ -447,7 +447,7 @@
  "SC": {
   "name": "South Carolina",
   "file": "states/SC.json",
-  "count": 805,
+  "count": 801,
   "center": [
    -80.9,
    33.9
