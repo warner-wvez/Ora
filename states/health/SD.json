@@ -1,18 +1,6 @@
 {
-"checked_at": "2026-12-06T21:04:17Z",
+"checked_at": "2026-12-08T02:13:18Z",
 "cameras": 715,
-"counts": {
-"frozen": 9
-},
-"status": {
-"https://sd.cdn.iteris-atis.com/camera_images/SDDEL/0/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDDEL/1/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDDEL/2/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDDEL/3/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDREL/0/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDREL/1/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDREL/2/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDREL/3/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDREL/4/latest.jpg": "frozen"
-}
+"counts": {},
+"status": {}
 }
