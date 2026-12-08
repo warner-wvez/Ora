@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-08T02:07:16Z",
+"checked_at": "2026-12-08T18:25:07Z",
 "cameras": 814,
 "counts": {
 "offline": 7,
-"placeholder": 26
+"placeholder": 23
 },
 "status": {
 "https://www.dot.nd.gov/travel-info/cameras/I29RP145GrandForksCenter.jpg": "placeholder",
@@ -33,11 +33,8 @@
 "https://www.dot.nd.gov/travel-info/cameras/ND22RP6BuffaloCouleeNorth.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/ND22RP6BuffaloCouleePavement.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/ND22RP6BuffaloCouleeSouth.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/ND32RP197Edinburgpavement.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/ND5RP152.WesthopeWest.jpg": "offline",
-"https://www.dot.nd.gov/travel-info/cameras/US85RP126.3LongxBridgeCenter.jpg": "placeholder",
-"https://www.dot.nd.gov/travel-info/cameras/US85RP126.3LongxBridgeNorth.jpg": "placeholder",
-"https://www.dot.nd.gov/travel-info/cameras/US85RP126.3LongxBridgePavement.jpg": "placeholder",
-"https://www.dot.nd.gov/travel-info/cameras/US85RP126.3LongxBridgeSouth.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/camerasND13RP308VeronaEast.jpg": "offline"
 }
 }

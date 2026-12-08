@@ -1,16 +1,14 @@
 {
-"checked_at": "2026-12-08T02:07:53Z",
+"checked_at": "2026-12-08T18:25:36Z",
 "cameras": 185,
 "counts": {
-"offline": 19,
+"offline": 16,
 "placeholder": 2
 },
 "status": {
 "http://ss.nmroads.com/snapshots/I10EBAvenidaDeMesilla.jpg": "offline",
 "http://ss.nmroads.com/snapshots/I10WBAvenidaDeMesilla.jpg": "offline",
-"http://ss.nmroads.com/snapshots/fairviewdr_espanola.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i-10lordsburgmm9.jpg": "offline",
-"http://ss.nmroads.com/snapshots/i-40_west_edgewood.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i10_mesquite.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i10_moteldrive.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i10eastus70.jpg": "offline",
@@ -25,7 +23,6 @@
 "http://ss.nmroads.com/snapshots/lci10ebmainst.jpg": "offline",
 "http://ss.nmroads.com/snapshots/lci10i25.jpg": "offline",
 "http://ss.nmroads.com/snapshots/lci10wbsmainst.jpg": "offline",
-"http://ss.nmroads.com/snapshots/lci25i10.jpg": "offline",
-"http://ss.nmroads.com/snapshots/tramway_lomas.jpg": "offline"
+"http://ss.nmroads.com/snapshots/lci25i10.jpg": "offline"
 }
 }

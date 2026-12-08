@@ -1,14 +1,14 @@
 {
-"checked_at": "2026-12-08T01:56:23Z",
+"checked_at": "2026-12-08T18:16:16Z",
 "cameras": 634,
 "counts": {
-"placeholder": 20
+"placeholder": 25
 },
 "status": {
-"https://api.algotraffic.com/v4/Cameras/1204/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/12091/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/12096/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/12103/snapshot.jpg": "placeholder",
+"https://api.algotraffic.com/v4/Cameras/13631/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/13653/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/13654/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/13657/snapshot.jpg": "placeholder",
@@ -17,13 +17,18 @@
 "https://api.algotraffic.com/v4/Cameras/13669/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/13672/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/13675/snapshot.jpg": "placeholder",
+"https://api.algotraffic.com/v4/Cameras/2421/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/30848/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/30852/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/30877/snapshot.jpg": "placeholder",
+"https://api.algotraffic.com/v4/Cameras/30924/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/30968/snapshot.jpg": "placeholder",
-"https://api.algotraffic.com/v4/Cameras/31179/snapshot.jpg": "placeholder",
+"https://api.algotraffic.com/v4/Cameras/31071/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/31192/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/31206/snapshot.jpg": "placeholder",
-"https://api.algotraffic.com/v4/Cameras/31529/snapshot.jpg": "placeholder"
+"https://api.algotraffic.com/v4/Cameras/31302/snapshot.jpg": "placeholder",
+"https://api.algotraffic.com/v4/Cameras/31463/snapshot.jpg": "placeholder",
+"https://api.algotraffic.com/v4/Cameras/31529/snapshot.jpg": "placeholder",
+"https://api.algotraffic.com/v4/Cameras/31538/snapshot.jpg": "placeholder"
 }
 }
