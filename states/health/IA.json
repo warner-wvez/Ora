@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-08T18:18:49Z",
+"checked_at": "2026-12-09T03:50:03Z",
 "cameras": 1241,
 "counts": {
-"offline": 145
+"offline": 144
 },
 "status": {
 "https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/80tv053hd.jpeg": "offline",
@@ -148,7 +148,6 @@
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_9-01.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_9-03.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_9-04.jpg": "offline",
-"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_96-01.jpg": "offline",
-"https://atmsqf.iowadot.gov/snapshots/public/Rural/D2TV10.jpeg": "offline"
+"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_96-01.jpg": "offline"
 }
 }
