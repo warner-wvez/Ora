@@ -1,6 +1,12 @@
 {
-"checked_at": "2026-12-09T03:54:31Z",
+"checked_at": "2026-12-10T14:32:41Z",
 "cameras": 426,
-"counts": {},
-"status": {}
+"counts": {
+"frozen": 3
+},
+"status": {
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Essex-628000-00-12-9-2026-3-45-6.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Essex-628000-01-12-9-2026-4-0-5.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Essex-628000-02-12-9-2026-4-0-5.jpg": "frozen"
+}
 }

@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-09T03:57:12Z",
+"checked_at": "2026-12-10T14:35:12Z",
 "cameras": 1093,
 "counts": {
-"offline": 91
+"offline": 96
 },
 "status": {
 "https://dot511.nebraska.gov/images/vid-001077058-00.jpg": "offline",
@@ -73,6 +73,11 @@
 "https://dot511.nebraska.gov/images/vid-006080227-05.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-006080227-06.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-006080227-07.jpg": "offline",
+"https://dot511.nebraska.gov/images/vid-006080237-01.jpg": "offline",
+"https://dot511.nebraska.gov/images/vid-006080237-02.jpg": "offline",
+"https://dot511.nebraska.gov/images/vid-006080237-03.jpg": "offline",
+"https://dot511.nebraska.gov/images/vid-006080237-04.jpg": "offline",
+"https://dot511.nebraska.gov/images/vid-006080248-03.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-007006085-01.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-007006085-02.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-007006085-03.jpg": "offline",
