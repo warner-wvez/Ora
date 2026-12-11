@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-10T14:35:12Z",
+"checked_at": "2026-12-11T09:26:43Z",
 "cameras": 1093,
 "counts": {
-"offline": 96
+"offline": 90
 },
 "status": {
 "https://dot511.nebraska.gov/images/vid-001077058-00.jpg": "offline",
@@ -77,7 +77,6 @@
 "https://dot511.nebraska.gov/images/vid-006080237-02.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-006080237-03.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-006080237-04.jpg": "offline",
-"https://dot511.nebraska.gov/images/vid-006080248-03.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-007006085-01.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-007006085-02.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-007006085-03.jpg": "offline",
@@ -86,11 +85,6 @@
 "https://dot511.nebraska.gov/images/vid-007089052-02.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-007089052-03.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-007089052-05.jpg": "offline",
-"https://dot511.nebraska.gov/images/vid-008011125-01.jpg": "offline",
-"https://dot511.nebraska.gov/images/vid-008011125-02.jpg": "offline",
-"https://dot511.nebraska.gov/images/vid-008011125-03.jpg": "offline",
-"https://dot511.nebraska.gov/images/vid-008011125-04.jpg": "offline",
-"https://dot511.nebraska.gov/images/vid-008011125-05.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-opstrailer2.jpg": "offline",
 "https://public.carsprogram.org/cameras/NE/Snapshots": "offline",
 "https://public.carsprogram.org/cameras/NE/Snapshots/images/vid-003030379-02.jpg": "offline",
