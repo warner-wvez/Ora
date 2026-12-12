@@ -1,8 +1,9 @@
 {
-"checked_at": "2026-12-12T05:54:34Z",
+"checked_at": "2026-12-12T22:05:51Z",
 "cameras": 1241,
 "counts": {
-"offline": 151
+"offline": 151,
+"frozen": 5
 },
 "status": {
 "https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/80tv053hd.jpeg": "offline",
@@ -61,6 +62,7 @@
 "https://atmsqf.iowadot.gov/SNAPSHOTS/PUBLIC/Metro/wwdtv84hb.jpeg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_0-02.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_1-03.jpg": "offline",
+"https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_10-00.jpg": "frozen",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_11-03.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_14-05.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_2-01.jpg": "offline",
@@ -70,6 +72,7 @@
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_52-03.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_6-01.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_7-00.jpg": "offline",
+"https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_74-00.jpg": "frozen",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_8-04.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_9-02.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/Public/RWIS/RWIS_96-01.jpg": "offline",
@@ -94,6 +97,9 @@
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_1-00.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_1-01.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_1-02.jpg": "offline",
+"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_10-01.jpg": "frozen",
+"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_10-02.jpg": "frozen",
+"https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_10-03.jpg": "frozen",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_14-00.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_14-01.jpg": "offline",
 "https://atmsqf.iowadot.gov/snapshots/public/RWIS/RWIS_14-02.jpg": "offline",

@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-12T06:02:11Z",
+"checked_at": "2026-12-12T22:12:32Z",
 "cameras": 1824,
 "counts": {
 "frozen": 1468,
-"placeholder": 280,
+"placeholder": 278,
 "offline": 3
 },
 "status": {
@@ -1751,8 +1751,6 @@
 "https://public.carsprogram.org/cameras/NYSDOT/TA_260.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/NYSDOT/other/1.jpg": "offline",
 "https://public.carsprogram.org/cameras/NYSDOT/other/2.jpg": "offline",
-"https://public.carsprogram.org/cameras/NYSDOT/other/33.jpg": "placeholder",
-"https://public.carsprogram.org/cameras/NYSDOT/other/38.jpg": "placeholder",
 "https://public.carsprogram.org/cameras/NYSDOT/other/49.jpg": "placeholder",
 "https://public.carsprogram.org/cameras/NYSDOT/other/50.jpg": "placeholder",
 "https://public.carsprogram.org/cameras/NYSDOT/other/52.jpg": "frozen",
