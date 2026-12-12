@@ -1,6 +1,11 @@
 {
-"checked_at": "2026-12-11T09:24:31Z",
+"checked_at": "2026-12-12T05:59:03Z",
 "cameras": 426,
-"counts": {},
-"status": {}
+"counts": {
+"frozen": 2
+},
+"status": {
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Ninemile-150005-00-12-10-2026-22-45-2.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Ninemile-150005-01-12-10-2026-22-45-2.jpg": "frozen"
+}
 }

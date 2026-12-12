@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-11T09:21:22Z",
+"checked_at": "2026-12-12T05:56:06Z",
 "cameras": 3636,
 "counts": {
-"placeholder": 775,
+"placeholder": 779,
 "frozen": 19,
 "offline": 12
 },
@@ -809,6 +809,10 @@
 "https://www.lakecountypassage.com/snapshots/US_12_@_IL_120_(Wireless)_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_IL_120_(Wireless)_cctv_South_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_IL_120_(Wireless)_cctv_West_Leg.jpg": "placeholder",
+"https://www.lakecountypassage.com/snapshots/US_12_@_IL_59_cctv_East_Leg.jpg": "placeholder",
+"https://www.lakecountypassage.com/snapshots/US_12_@_IL_59_cctv_North_Leg.jpg": "placeholder",
+"https://www.lakecountypassage.com/snapshots/US_12_@_IL_59_cctv_South_Leg.jpg": "placeholder",
+"https://www.lakecountypassage.com/snapshots/US_12_@_IL_59_cctv_West_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_Volo_Village_Rd_(Wireless)_cctv_East_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_Volo_Village_Rd_(Wireless)_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_Volo_Village_Rd_(Wireless)_cctv_South_Leg.jpg": "placeholder",

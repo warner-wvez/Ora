@@ -1,28 +1,12 @@
 {
-"checked_at": "2026-12-11T09:24:15Z",
+"checked_at": "2026-12-12T05:58:49Z",
 "cameras": 931,
 "counts": {
-"offline": 22
+"offline": 6
 },
 "status": {
-"https://streamingjxn2.mdottraffic.com/thumbnail?application=rtplive&streamname=021104.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn2.mdottraffic.com/thumbnail?application=rtplive&streamname=021105.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn2.mdottraffic.com/thumbnail?application=rtplive&streamname=021106.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn2.mdottraffic.com/thumbnail?application=rtplive&streamname=021305.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn2.mdottraffic.com/thumbnail?application=rtplive&streamname=021306.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn2.mdottraffic.com/thumbnail?application=rtplive&streamname=021307.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn2.mdottraffic.com/thumbnail?application=rtplive&streamname=021308.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn2.mdottraffic.com/thumbnail?application=rtplive&streamname=021401.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn2.mdottraffic.com/thumbnail?application=rtplive&streamname=021402.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn2.mdottraffic.com/thumbnail?application=rtplive&streamname=021403.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn2.mdottraffic.com/thumbnail?application=rtplive&streamname=021404.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn3.mdottraffic.com/thumbnail?application=rtplive&streamname=010306.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn3.mdottraffic.com/thumbnail?application=rtplive&streamname=010806.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
 "https://streamingjxn3.mdottraffic.com/thumbnail?application=rtplive&streamname=020508.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn4.mdottraffic.com/thumbnail?application=rtplive&streamname=022007.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn4.mdottraffic.com/thumbnail?application=rtplive&streamname=022008.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn4.mdottraffic.com/thumbnail?application=rtplive&streamname=022101.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingjxn4.mdottraffic.com/thumbnail?application=rtplive&streamname=022102.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
+"https://streamingjxn5.mdottraffic.com/thumbnail?application=rtplive&streamname=021408.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
 "https://streaminglym2.mdottraffic.com/thumbnail?application=rtplive&streamname=051904.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
 "https://streamingshvn2.mdottraffic.com/thumbnail?application=rtplive&streamname=041906.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
 "https://streamingshvn2.mdottraffic.com/thumbnail?application=rtplive&streamname=041907.stream&size=640x480&format=jpg&fitmode=stretch": "offline",

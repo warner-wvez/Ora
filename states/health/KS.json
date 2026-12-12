@@ -1,12 +1,14 @@
 {
-"checked_at": "2026-12-11T09:21:51Z",
+"checked_at": "2026-12-12T05:56:35Z",
 "cameras": 590,
 "counts": {
 "offline": 9,
-"placeholder": 10
+"frozen": 1,
+"placeholder": 12
 },
 "status": {
 "https://kscam.carsprogram.org/snapshots/5-015-0695-2-K-15&Venture.jpeg": "offline",
+"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K035NBC-06.jpg": "frozen",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K035SBC-10.jpg": "offline",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K069NBC-02.jpg": "offline",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K069NBC-36.jpg": "placeholder",
@@ -15,6 +17,8 @@
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K069SBC-04.jpg": "offline",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K069SBC-52.jpg": "offline",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K069SBIPC-66.jpg": "offline",
+"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M035NBC-02.jpg": "placeholder",
+"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M035NBC-04.jpg": "placeholder",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M070EBC-51A-LQ.jpg": "offline",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/PTCCTV0021-LQ.jpg": "placeholder",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/PTCCTV0022-LQ.jpg": "placeholder",
