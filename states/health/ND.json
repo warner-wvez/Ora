@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-12T22:11:37Z",
+"checked_at": "2026-12-13T13:32:30Z",
 "cameras": 814,
 "counts": {
 "offline": 7,
-"placeholder": 13
+"placeholder": 18
 },
 "status": {
 "https://www.dot.nd.gov/travel-info/cameras/I29RP68.237Fargo19th&40thAveNPavement.jpg": "offline",
@@ -25,6 +25,11 @@
 "https://www.dot.nd.gov/travel-info/cameras/ND200RP177GarrisonDamPavement.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/ND200RP177GarrisonDamWest.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/ND5RP152.WesthopeWest.jpg": "offline",
+"https://www.dot.nd.gov/travel-info/cameras/dunseithcenter.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/dunseitheast.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/dunseithpavement.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/dunseithsouth.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/dunseithwest.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/camerasND13RP308VeronaEast.jpg": "offline"
 }
 }

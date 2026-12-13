@@ -1,13 +1,14 @@
 {
-"checked_at": "2026-12-12T22:12:08Z",
+"checked_at": "2026-12-13T13:33:04Z",
 "cameras": 185,
 "counts": {
-"offline": 9,
+"offline": 10,
 "placeholder": 3
 },
 "status": {
 "http://ss.nmroads.com/snapshots/i-10lordsburgmm9.jpg": "offline",
-"http://ss.nmroads.com/snapshots/i-40eb_juantabo.jpg": "offline",
+"http://ss.nmroads.com/snapshots/i-25nb_broadway.jpg": "offline",
+"http://ss.nmroads.com/snapshots/i-40wb_sedillohill.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i10eastus70.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i25_oldpecos.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i25nb_cerrillos.jpg": "placeholder",
