@@ -1,14 +1,13 @@
 {
-"checked_at": "2026-12-13T13:33:04Z",
+"checked_at": "2026-12-14T07:58:53Z",
 "cameras": 185,
 "counts": {
-"offline": 10,
+"offline": 11,
 "placeholder": 3
 },
 "status": {
+"http://ss.nmroads.com/snapshots/fairviewdr_espanola.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i-10lordsburgmm9.jpg": "offline",
-"http://ss.nmroads.com/snapshots/i-25nb_broadway.jpg": "offline",
-"http://ss.nmroads.com/snapshots/i-40wb_sedillohill.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i10eastus70.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i25_oldpecos.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i25nb_cerrillos.jpg": "placeholder",
@@ -16,6 +15,8 @@
 "http://ss.nmroads.com/snapshots/i25nb_richards.jpg": "placeholder",
 "http://ss.nmroads.com/snapshots/i25sb_richards.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i25sb_stfrancis.jpg": "offline",
+"http://ss.nmroads.com/snapshots/i40-sunsetcanyon.jpg": "offline",
+"http://ss.nmroads.com/snapshots/i40east-exit36.jpg": "offline",
 "http://ss.nmroads.com/snapshots/lci10i25.jpg": "offline",
 "http://ss.nmroads.com/snapshots/lci25i10.jpg": "offline",
 "http://ss.nmroads.com/snapshots/pojoaque.jpg": "placeholder"

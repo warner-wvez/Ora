@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-13T13:25:25Z",
+"checked_at": "2026-12-14T07:51:05Z",
 "cameras": 1260,
 "counts": {
-"frozen": 21,
-"placeholder": 19
+"frozen": 23,
+"placeholder": 17
 },
 "status": {
 "https://cocam.carsprogram.org/Cellular/008S00020CAM1RHS-E.jpg": "frozen",
@@ -12,6 +12,9 @@
 "https://cocam.carsprogram.org/Cellular/013S01570CAM1RHS-E.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/013S01570CAM1RHS-N.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/013S01570CAM1RHS-S.jpg": "frozen",
+"https://cocam.carsprogram.org/Cellular/024E32090CAM1NEC-E.jpg": "frozen",
+"https://cocam.carsprogram.org/Cellular/024E32090CAM1NEC-N.jpg": "frozen",
+"https://cocam.carsprogram.org/Cellular/024E32090CAM1NEC-W.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/034E11725CAM1SEC-E.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/034E11725CAM1SEC-Road.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/034E11725CAM1SEC-W.jpg": "frozen",
@@ -34,12 +37,9 @@
 "https://cocam.carsprogram.org/Snapshots/009S08600CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/025S20810CAM1GP5.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/025S25505CAM1RP1.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/036E04715CAM1RHS.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/044E00025CAM1SEC.flv.png": "placeholder",
+"https://cocam.carsprogram.org/Snapshots/036E04040CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/070E27790CAM1RHS.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/070W25465CAM1RHS.flv.png": "frozen",
 "https://cocam.carsprogram.org/Snapshots/070W26165CAM1MED.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/076E00945CAM1GP2.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/083N05425CAM1NEC.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/085N20530CAM1NEC.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/121N01515CAM1NEC.flv.png": "placeholder",

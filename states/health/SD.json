@@ -1,14 +1,10 @@
 {
-"checked_at": "2026-12-13T13:38:08Z",
+"checked_at": "2026-12-14T08:03:50Z",
 "cameras": 715,
 "counts": {
-"frozen": 9
+"frozen": 5
 },
 "status": {
-"https://sd.cdn.iteris-atis.com/camera_images/SDCSR/0/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDCSR/1/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDCSR/2/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDCSR/3/latest.jpg": "frozen",
 "https://sd.cdn.iteris-atis.com/camera_images/SDHOW/0/latest.jpg": "frozen",
 "https://sd.cdn.iteris-atis.com/camera_images/SDHOW/1/latest.jpg": "frozen",
 "https://sd.cdn.iteris-atis.com/camera_images/SDHOW/2/latest.jpg": "frozen",
