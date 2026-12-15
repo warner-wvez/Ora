@@ -148,7 +148,7 @@
  "CO": {
   "name": "Colorado",
   "file": "states/CO.json",
-  "count": 1001,
+  "count": 997,
   "center": [
    -105.5,
    39.0
@@ -159,7 +159,7 @@
  "IA": {
   "name": "Iowa",
   "file": "states/IA.json",
-  "count": 849,
+  "count": 843,
   "center": [
    -93.5,
    42.0
@@ -170,7 +170,7 @@
  "NE": {
   "name": "Nebraska",
   "file": "states/NE.json",
-  "count": 358,
+  "count": 353,
   "center": [
    -99.8,
    41.5
@@ -181,7 +181,7 @@
  "IN": {
   "name": "Indiana",
   "file": "states/IN.json",
-  "count": 788,
+  "count": 787,
   "center": [
    -86.3,
    39.9
@@ -214,7 +214,7 @@
  "CA": {
   "name": "California",
   "file": "states/CA.json",
-  "count": 3300,
+  "count": 3314,
   "center": [
    -119.6,
    37.3
@@ -247,7 +247,7 @@
  "OH": {
   "name": "Ohio",
   "file": "states/OH.json",
-  "count": 1127,
+  "count": 1125,
   "center": [
    -82.8,
    40.3
@@ -281,7 +281,7 @@
  "NY": {
   "name": "New York",
   "file": "states/NY.json",
-  "count": 1821,
+  "count": 1790,
   "center": [
    -75.5,
    42.9
@@ -292,7 +292,7 @@
  "DE": {
   "name": "Delaware",
   "file": "states/DE.json",
-  "count": 374,
+  "count": 377,
   "center": [
    -75.45,
    39.1
@@ -326,7 +326,7 @@
  "OK": {
   "name": "Oklahoma",
   "file": "states/OK.json",
-  "count": 207,
+  "count": 214,
   "center": [
    -97.5,
    35.5
@@ -370,7 +370,7 @@
  "SD": {
   "name": "South Dakota",
   "file": "states/SD.json",
-  "count": 177,
+  "count": 174,
   "center": [
    -100.3,
    44.4
@@ -381,7 +381,7 @@
  "AR": {
   "name": "Arkansas",
   "file": "states/AR.json",
-  "count": 536,
+  "count": 539,
   "center": [
    -92.4,
    34.8
@@ -414,7 +414,7 @@
  "MO": {
   "name": "Missouri",
   "file": "states/MO.json",
-  "count": 693,
+  "count": 990,
   "center": [
    -92.5,
    38.5
@@ -425,7 +425,7 @@
  "AL": {
   "name": "Alabama",
   "file": "states/AL.json",
-  "count": 634,
+  "count": 641,
   "center": [
    -86.8,
    32.8
@@ -447,7 +447,7 @@
  "SC": {
   "name": "South Carolina",
   "file": "states/SC.json",
-  "count": 801,
+  "count": 800,
   "center": [
    -80.9,
    33.9
@@ -513,7 +513,7 @@
  "MD": {
   "name": "Maryland",
   "file": "states/MD.json",
-  "count": 553,
+  "count": 554,
   "center": [
    -77.2,
    39.2
