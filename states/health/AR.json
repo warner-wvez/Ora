@@ -1,16 +1,16 @@
 {
-"checked_at": "2026-12-14T07:49:57Z",
+"checked_at": "2026-12-15T10:02:26Z",
 "cameras": 559,
 "counts": {
 "placeholder": 6,
-"frozen": 41
+"frozen": 34
 },
 "status": {
 "https://layers.idrivearkansas.com/cameras/101.jpg": "placeholder",
 "https://layers.idrivearkansas.com/cameras/109.jpg": "placeholder",
 "https://layers.idrivearkansas.com/cameras/111.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/112.jpg": "frozen",
-"https://layers.idrivearkansas.com/cameras/210.jpg": "frozen",
+"https://layers.idrivearkansas.com/cameras/198.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/297.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/50.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/51.jpg": "frozen",
@@ -18,10 +18,6 @@
 "https://layers.idrivearkansas.com/cameras/53.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/54.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/55.jpg": "frozen",
-"https://layers.idrivearkansas.com/cameras/552.jpg": "frozen",
-"https://layers.idrivearkansas.com/cameras/553.jpg": "frozen",
-"https://layers.idrivearkansas.com/cameras/554.jpg": "frozen",
-"https://layers.idrivearkansas.com/cameras/555.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/56.jpg": "placeholder",
 "https://layers.idrivearkansas.com/cameras/58.jpg": "placeholder",
 "https://layers.idrivearkansas.com/cameras/59.jpg": "frozen",
@@ -36,9 +32,7 @@
 "https://layers.idrivearkansas.com/cameras/69.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/70.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/71.jpg": "frozen",
-"https://layers.idrivearkansas.com/cameras/719.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/72.jpg": "frozen",
-"https://layers.idrivearkansas.com/cameras/720.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/73.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/74.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/75.jpg": "frozen",
@@ -51,7 +45,6 @@
 "https://layers.idrivearkansas.com/cameras/82.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/83.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/84.jpg": "frozen",
-"https://layers.idrivearkansas.com/cameras/875.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/99.jpg": "placeholder"
 }
 }

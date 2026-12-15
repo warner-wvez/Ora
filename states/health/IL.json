@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-14T07:54:11Z",
+"checked_at": "2026-12-15T10:07:15Z",
 "cameras": 3636,
 "counts": {
-"placeholder": 790,
+"placeholder": 786,
 "frozen": 19,
 "offline": 12
 },
@@ -134,7 +134,7 @@
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SWB_I-55_4177090_-8784509_1_NONE.jpg": "frozen",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SWB_I-57_4158579_-8772999_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SWB_I-90_4184787_-8764391_1_NONE.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_WB_Albin_4188597_-8791483_1_NONE.jpg": "placeholder",
+"https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_WB_Albin_4188597_-8791483_3_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_WB_I-290_4187030_-8788090_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_WB_I-290_4187135_-8786190_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_WB_I-290_4187423_-8772235_1_NONE.jpg": "placeholder",
@@ -761,10 +761,6 @@
 "https://www.lakecountypassage.com/snapshots/Delany_@_Sunset_cctv_East_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/Delany_@_Sunset_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/Delany_@_Sunset_cctv_South_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/Gilmer_@_Ellis_(Wireless)_cctv_East_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/Gilmer_@_Ellis_(Wireless)_cctv_North_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/Gilmer_@_Ellis_(Wireless)_cctv_South_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/Gilmer_@_Ellis_(Wireless)_cctv_West_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/Grass_Lake_@_Eagle_Way_(Wireless)_cctv_East_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/Grass_Lake_@_Eagle_Way_(Wireless)_cctv_West_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/Hunt_Club_@_Millburn_(Wireless)_cctv_North_Leg.jpg": "placeholder",
