@@ -1,30 +1,16 @@
 {
-"checked_at": "2026-12-15T10:04:14Z",
+"checked_at": "2026-12-16T05:55:50Z",
 "cameras": 1238,
 "counts": {
-"frozen": 1,
-"placeholder": 19
+"placeholder": 5,
+"frozen": 1
 },
 "status": {
-"https://cocam.carsprogram.org/Cellular/071S14405CAM1RHS.jpg": "frozen",
 "https://cocam.carsprogram.org/Snapshots/009S08600CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/025S25505CAM1RP1.flv.png": "placeholder",
+"https://cocam.carsprogram.org/Snapshots/070W25465CAM1RHS.flv.png": "frozen",
 "https://cocam.carsprogram.org/Snapshots/083N05425CAM1NEC.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/085N20530CAM1NEC.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/088E02165CAM1SWC.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/287S30315CAM1NWC.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/391S00860CAM1NWC.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/391S00945CAM1SWC.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470E00045CAM1RHS.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470E00120CAM1GP3.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470E01395CAM1RHS.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470E01900CAM1RHS.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470E02210CAM1RHS.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470W01245CAM1NEC.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470W01555CAM1RHS.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470W01955CAM1RHS.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470W02410CAM1RP1.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470W02465CAM1RHS.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470W02595CAM1RP1.flv.png": "placeholder"
+"https://cocam.carsprogram.org/Snapshots/088E02165CAM1SWC.flv.png": "placeholder"
 }
 }

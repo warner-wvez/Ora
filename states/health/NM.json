@@ -1,14 +1,14 @@
 {
-"checked_at": "2026-12-15T10:12:30Z",
+"checked_at": "2026-12-16T06:02:51Z",
 "cameras": 185,
 "counts": {
 "offline": 9,
-"placeholder": 3
+"placeholder": 2
 },
 "status": {
+"http://ss.nmroads.com/snapshots/fairviewdr_espanola.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i-10lordsburgmm9.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i25_oldpecos.jpg": "offline",
-"http://ss.nmroads.com/snapshots/i25nb_cerrillos.jpg": "placeholder",
 "http://ss.nmroads.com/snapshots/i25nb_oldpecos.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i25nb_richards.jpg": "placeholder",
 "http://ss.nmroads.com/snapshots/i25sb_richards.jpg": "offline",
@@ -16,7 +16,6 @@
 "http://ss.nmroads.com/snapshots/i40-4th.jpg": "offline",
 "http://ss.nmroads.com/snapshots/lci10i25.jpg": "offline",
 "http://ss.nmroads.com/snapshots/lci25i10.jpg": "offline",
-"http://ss.nmroads.com/snapshots/pdn_coors.jpg": "offline",
 "http://ss.nmroads.com/snapshots/pojoaque.jpg": "placeholder"
 }
 }
