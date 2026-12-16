@@ -1,6 +1,10 @@
 {
-"checked_at": "2026-12-06T21:08:21Z",
+"checked_at": "2026-12-16T17:44:24Z",
 "cameras": 89,
-"counts": {},
-"status": {}
+"counts": {
+"placeholder": 1
+},
+"status": {
+"https://www.newengland511.org/map/Cctv/958": "placeholder"
+}
 }

@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-16T06:03:53Z",
+"checked_at": "2026-12-16T17:35:38Z",
 "cameras": 1125,
 "counts": {
 "frozen": 28,
-"offline": 2
+"offline": 1
 },
 "status": {
 "https://itscameras.dot.state.oh.us/images/CLE/CLE072.jpg": "frozen",
@@ -34,7 +34,6 @@
 "https://itscameras.dot.state.oh.us:443/images/artimis/SR-125_Merwin_Ten_Mile.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/SR-125_Thriftway.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/SR-125_Waterford.jpg": "frozen",
-"https://itscameras.dot.state.oh.us:443/images/cmh/70-Mooberry-Parsons.jpg": "offline",
 "https://itscameras.dot.state.oh.us:443/images/toledo/SR2-WB-EastSign.jpg": "offline"
 }
 }

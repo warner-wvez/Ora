@@ -6678,5 +6678,20 @@
   "sha": "08b8bb83d5b3b6c3",
   "first_seen": "2026-12-10T14:43:31Z",
   "state": "WI"
+ },
+ "32715:c50dc01eb759": {
+  "sha": "bbb3e19dc05399c3",
+  "first_seen": "2026-12-16T17:25:42Z",
+  "state": "ID"
+ },
+ "32798:13c9e485b791": {
+  "sha": "953aa15a88d34232",
+  "first_seen": "2026-12-16T17:25:42Z",
+  "state": "ID"
+ },
+ "19396:f30e27711829": {
+  "sha": "7bfe19b8957cabbc",
+  "first_seen": "2026-12-16T17:28:31Z",
+  "state": "LA"
  }
 }

@@ -1,15 +1,22 @@
 {
-"checked_at": "2026-12-06T20:57:23Z",
+"checked_at": "2026-12-16T17:33:30Z",
 "cameras": 183,
 "counts": {
-"placeholder": 6
+"placeholder": 13
 },
 "status": {
-"https://www.newengland511.org/map/Cctv/1311": "placeholder",
+"https://www.newengland511.org/map/Cctv/1252": "placeholder",
+"https://www.newengland511.org/map/Cctv/1253": "placeholder",
+"https://www.newengland511.org/map/Cctv/1254": "placeholder",
+"https://www.newengland511.org/map/Cctv/1255": "placeholder",
+"https://www.newengland511.org/map/Cctv/1256": "placeholder",
+"https://www.newengland511.org/map/Cctv/1257": "placeholder",
+"https://www.newengland511.org/map/Cctv/1258": "placeholder",
+"https://www.newengland511.org/map/Cctv/1303": "placeholder",
 "https://www.newengland511.org/map/Cctv/1313": "placeholder",
 "https://www.newengland511.org/map/Cctv/1314": "placeholder",
-"https://www.newengland511.org/map/Cctv/1379": "placeholder",
 "https://www.newengland511.org/map/Cctv/1400": "placeholder",
-"https://www.newengland511.org/map/Cctv/1412": "placeholder"
+"https://www.newengland511.org/map/Cctv/1412": "placeholder",
+"https://www.newengland511.org/map/Cctv/875": "placeholder"
 }
 }
