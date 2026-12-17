@@ -1,11 +1,12 @@
 {
-"checked_at": "2026-12-17T00:04:05Z",
+"checked_at": "2026-12-17T05:47:32Z",
 "cameras": 1238,
 "counts": {
-"placeholder": 8
+"placeholder": 9
 },
 "status": {
 "https://cocam.carsprogram.org/Snapshots/006W28085CAM1RP1.flv.png": "placeholder",
+"https://cocam.carsprogram.org/Snapshots/009S08600CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/025N21165CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/025S25505CAM1RP1.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/083N05425CAM1NEC.flv.png": "placeholder",
