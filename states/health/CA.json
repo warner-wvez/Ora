@@ -1,12 +1,13 @@
 {
-"checked_at": "2026-12-17T12:58:56Z",
+"checked_at": "2026-12-17T22:02:18Z",
 "cameras": 3314,
 "counts": {
-"offline": 3,
+"offline": 4,
 "frozen": 2
 },
 "status": {
 "https://cwwp2.dot.ca.gov/data/d1/cctv/image/us101eureka4thhlookingnorthcxxx/us101eureka4thhlookingnorthcxxx.jpg": "offline",
+"https://cwwp2.dot.ca.gov/data/d1/cctv/image/us101jacobsairport/us101jacobsairport.jpg": "offline",
 "https://cwwp2.dot.ca.gov/data/d10/cctv/image/162wbdakotaave/162wbdakotaave.jpg": "frozen",
 "https://cwwp2.dot.ca.gov/data/d3/cctv/image/hwy99ateeatonrd1/hwy99ateeatonrd1.jpg": "offline",
 "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tv975i80e80manuelcampospkwy/tv975i80e80manuelcampospkwy.jpg": "frozen",

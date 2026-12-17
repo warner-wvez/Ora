@@ -1,14 +1,13 @@
 {
-"checked_at": "2026-12-17T13:08:56Z",
+"checked_at": "2026-12-17T22:11:55Z",
 "cameras": 1125,
 "counts": {
-"frozen": 28,
-"offline": 3
+"frozen": 27,
+"offline": 1
 },
 "status": {
 "https://itscameras.dot.state.oh.us/images/CLE/CLE072.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CLE/CLE173-L.jpg": "frozen",
-"https://itscameras.dot.state.oh.us/images/CMH/CMH057-L.jpg": "offline",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH074.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH080.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH081.jpg": "frozen",
@@ -26,11 +25,9 @@
 "https://itscameras.dot.state.oh.us:443/images/CMH/I-70 at MM 88.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D01/D01HQ.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D03/D03-033.jpg": "frozen",
-"https://itscameras.dot.state.oh.us:443/images/D05/D05-030.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05_027.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05_027_1.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/3rd_CWB.jpg": "frozen",
-"https://itscameras.dot.state.oh.us:443/images/artimis/CCTV4167.jpg": "offline",
 "https://itscameras.dot.state.oh.us:443/images/artimis/CCTV4169.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/CCTV4190.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/SR-125_Merwin_Ten_Mile.jpg": "frozen",
