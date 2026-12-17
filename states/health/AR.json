@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-17T05:47:01Z",
+"checked_at": "2026-12-17T12:57:32Z",
 "cameras": 559,
 "counts": {
 "placeholder": 6,
-"frozen": 32
+"frozen": 33
 },
 "status": {
 "https://layers.idrivearkansas.com/cameras/101.jpg": "placeholder",
@@ -24,6 +24,7 @@
 "https://layers.idrivearkansas.com/cameras/62.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/64.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/65.jpg": "frozen",
+"https://layers.idrivearkansas.com/cameras/651.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/66.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/67.jpg": "frozen",
 "https://layers.idrivearkansas.com/cameras/68.jpg": "frozen",

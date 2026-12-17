@@ -1,12 +1,13 @@
 {
-"checked_at": "2026-12-17T05:50:41Z",
+"checked_at": "2026-12-17T13:03:06Z",
 "cameras": 247,
 "counts": {
-"offline": 11
+"offline": 12
 },
 "status": {
 "https://www.trimarc.org/images/milestone/CCTV_02_KY911_0001.jpg": "offline",
 "https://www.trimarc.org/images/milestone/CCTV_05_64_0054-1.jpg": "offline",
+"https://www.trimarc.org/images/milestone/CCTV_05_64_0104.jpg": "offline",
 "https://www.trimarc.org/images/milestone/CCTV_05_65_1359.jpg": "offline",
 "https://www.trimarc.org/images/milestone/CCTV_06_71_0770.jpg": "offline",
 "https://www.trimarc.org/images/milestone/CCTV_06_75_1725.jpg": "offline",

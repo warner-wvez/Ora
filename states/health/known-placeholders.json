@@ -6693,5 +6693,10 @@
   "sha": "7bfe19b8957cabbc",
   "first_seen": "2026-12-16T17:28:31Z",
   "state": "LA"
+ },
+ "39802:3b96ff840bd5": {
+  "sha": "ac362f324df44abc",
+  "first_seen": "2026-12-17T13:12:14Z",
+  "state": "RI"
  }
 }

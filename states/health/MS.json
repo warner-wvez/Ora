@@ -1,11 +1,10 @@
 {
-"checked_at": "2026-12-17T05:52:29Z",
+"checked_at": "2026-12-17T13:04:59Z",
 "cameras": 938,
 "counts": {
-"offline": 2
+"offline": 1
 },
 "status": {
-"https://streamingjxn3.mdottraffic.com/thumbnail?application=rtplive&streamname=011306.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
 "https://streamingshvn2.mdottraffic.com/thumbnail?application=rtplive&streamname=042804.stream&size=640x480&format=jpg&fitmode=stretch": "offline"
 }
 }
