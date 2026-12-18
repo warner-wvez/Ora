@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-18T05:20:36Z",
+"checked_at": "2026-12-18T12:42:40Z",
 "cameras": 3636,
 "counts": {
-"placeholder": 837,
+"placeholder": 834,
 "frozen": 21,
 "offline": 12
 },
@@ -855,9 +855,6 @@
 "https://www.lakecountypassage.com/snapshots/IL_120_@_Wilson_(Wireless)_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/IL_120_@_Wilson_(Wireless)_cctv_South_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/IL_120_@_Wilson_(Wireless)_cctv_West_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/IL_137_(Sheridan)_@_Beach_cctv_North_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/IL_137_(Sheridan)_@_Beach_cctv_South_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/IL_137_(Sheridan)_@_Beach_cctv_West_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/IL_173_@_Deep_Lake_(Wireless)_cctv_East_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/IL_173_@_Deep_Lake_(Wireless)_cctv_North_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/IL_173_@_Deep_Lake_(Wireless)_cctv_South_Leg.jpg": "frozen",

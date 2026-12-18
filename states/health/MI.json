@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-18T05:21:37Z",
+"checked_at": "2026-12-18T12:43:33Z",
 "cameras": 790,
 "counts": {
-"placeholder": 205,
+"placeholder": 207,
 "offline": 3
 },
 "status": {
@@ -41,6 +41,7 @@
 "https://micamerasimages.net/thumbs/internet_cam_057.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_058.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_061.flv.jpg": "placeholder",
+"https://micamerasimages.net/thumbs/internet_cam_062.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_063.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_067.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_068.flv.jpg": "placeholder",
@@ -180,6 +181,7 @@
 "https://micamerasimages.net/thumbs/semtoc_cam_260.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/semtoc_cam_263.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/semtoc_cam_266.flv.jpg": "placeholder",
+"https://micamerasimages.net/thumbs/semtoc_cam_275.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/semtoc_cam_286.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/semtoc_cam_288.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/semtoc_cam_289.flv.jpg": "placeholder",
