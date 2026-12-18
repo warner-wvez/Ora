@@ -1,11 +1,14 @@
 {
-"checked_at": "2026-12-17T22:02:40Z",
+"checked_at": "2026-12-18T05:17:41Z",
 "cameras": 1238,
 "counts": {
-"frozen": 21,
+"frozen": 26,
 "placeholder": 5
 },
 "status": {
+"https://cocam.carsprogram.org/Cellular/034E01470CAM1RHS-N.jpg": "frozen",
+"https://cocam.carsprogram.org/Cellular/034E01470CAM1RHS-Road.jpg": "frozen",
+"https://cocam.carsprogram.org/Cellular/034E01470CAM1RHS-S.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/034E13735CAM1RHS-E.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/034E13735CAM1RHS-Road.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/034E13735CAM1RHS-W.jpg": "frozen",
@@ -23,6 +26,8 @@
 "https://cocam.carsprogram.org/Cellular/112W01315CAM1NEC-S.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/112W01315CAM1NEC-W.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/160E11375CAM1RHS-E.jpg": "frozen",
+"https://cocam.carsprogram.org/Cellular/550N02565CAM1GP1-N.jpg": "frozen",
+"https://cocam.carsprogram.org/Cellular/550N02565CAM1GP1-S.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/550N05690CAM1RHS-N.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/550N08795CAM1RHS-N.jpg": "frozen",
 "https://cocam.carsprogram.org/Cellular/550N08795CAM1RHS-Roadway.jpg": "frozen",

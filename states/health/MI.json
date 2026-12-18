@@ -1,15 +1,17 @@
 {
-"checked_at": "2026-12-17T22:06:46Z",
+"checked_at": "2026-12-18T05:21:37Z",
 "cameras": 790,
 "counts": {
-"placeholder": 203,
+"placeholder": 205,
 "offline": 3
 },
 "status": {
 "https://micamerasimages.net/thumbs/grand_cam_004.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/grand_cam_014.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/grand_cam_036.flv.jpg": "placeholder",
+"https://micamerasimages.net/thumbs/grand_cam_066.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_001.flv.jpg": "placeholder",
+"https://micamerasimages.net/thumbs/internet_cam_002.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_003.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_004.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_008.flv.jpg": "placeholder",
