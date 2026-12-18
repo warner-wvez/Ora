@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-18T12:48:29Z",
+"checked_at": "2026-12-18T22:06:30Z",
 "cameras": 1125,
 "counts": {
-"frozen": 27,
+"frozen": 25,
 "offline": 2
 },
 "status": {
@@ -18,8 +18,6 @@
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_Bach_Buxton.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_at_I-275_SB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-28_at_I-275_NB.jpg": "frozen",
-"https://itscameras.dot.state.oh.us/images/toledo/I-475_at_US-23_Split_2.jpg": "frozen",
-"https://itscameras.dot.state.oh.us/images/toledo/US-23_at_N_of_I-475.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CLE/CCTV3135.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CLE/CLE024-L.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CMH/CCTV2191.jpg": "frozen",
