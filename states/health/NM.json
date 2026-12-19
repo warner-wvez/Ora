@@ -1,21 +1,26 @@
 {
-"checked_at": "2026-12-18T22:05:25Z",
+"checked_at": "2026-12-19T05:13:46Z",
 "cameras": 185,
 "counts": {
-"offline": 8,
+"offline": 13,
 "placeholder": 3
 },
 "status": {
 "http://ss.nmroads.com/snapshots/i-10lordsburgmm9.jpg": "offline",
-"http://ss.nmroads.com/snapshots/i-40w_atriscovista.jpg": "offline",
+"http://ss.nmroads.com/snapshots/i-25n_pdn.jpg": "offline",
+"http://ss.nmroads.com/snapshots/i-40_zamoraroad.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i25_oldpecos.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i25nb_oldpecos.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i25nb_richards.jpg": "placeholder",
 "http://ss.nmroads.com/snapshots/i25sb_richards.jpg": "offline",
 "http://ss.nmroads.com/snapshots/i25sb_stfrancis.jpg": "offline",
+"http://ss.nmroads.com/snapshots/i25sbmlk.jpg": "offline",
+"http://ss.nmroads.com/snapshots/i40east-exit36.jpg": "offline",
 "http://ss.nmroads.com/snapshots/lci10i25.jpg": "offline",
 "http://ss.nmroads.com/snapshots/lci25i10.jpg": "offline",
+"http://ss.nmroads.com/snapshots/pdn_jefferson.jpg": "offline",
 "http://ss.nmroads.com/snapshots/pojoaque.jpg": "placeholder",
-"http://ss.nmroads.com/snapshots/us70_organmtn.jpg": "placeholder"
+"http://ss.nmroads.com/snapshots/us70_organmtn.jpg": "placeholder",
+"http://ss.nmroads.com/snapshots/vaughn.jpg": "offline"
 }
 }
