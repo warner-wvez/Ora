@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-19T05:14:48Z",
+"checked_at": "2026-12-19T12:09:29Z",
 "cameras": 1125,
 "counts": {
 "frozen": 25,
@@ -7,7 +7,6 @@
 },
 "status": {
 "https://itscameras.dot.state.oh.us/images/CLE/CLE072.jpg": "frozen",
-"https://itscameras.dot.state.oh.us/images/CLE/CLE098-L.jpg": "offline",
 "https://itscameras.dot.state.oh.us/images/CLE/CLE173-L.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH074.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH080.jpg": "frozen",
@@ -24,6 +23,7 @@
 "https://itscameras.dot.state.oh.us:443/images/CMH/I-70 at MM 88.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D01/D01HQ.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D03/D03-033.jpg": "frozen",
+"https://itscameras.dot.state.oh.us:443/images/D03/SR-4_at_Strub.jpg": "offline",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05_027.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05_027_1.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/3rd_CWB.jpg": "frozen",
