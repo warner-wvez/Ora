@@ -1,6 +1,13 @@
 {
-"checked_at": "2026-12-20T05:00:44Z",
+"checked_at": "2026-12-20T12:14:38Z",
 "cameras": 426,
-"counts": {},
-"status": {}
+"counts": {
+"frozen": 4
+},
+"status": {
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bowmans-301002-00-12-18-2026-22-45-3.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bowmans-301002-01-12-18-2026-22-45-3.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bowmans-301002-02-12-18-2026-22-30-3.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bowmans-301002-03-12-18-2026-22-30-3.jpg": "frozen"
+}
 }

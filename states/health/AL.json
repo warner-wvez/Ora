@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-20T04:54:57Z",
+"checked_at": "2026-12-20T12:07:28Z",
 "cameras": 641,
 "counts": {
-"placeholder": 25
+"placeholder": 27
 },
 "status": {
 "https://api.algotraffic.com/v4/Cameras/12091/snapshot.jpg": "placeholder",
@@ -26,9 +26,11 @@
 "https://api.algotraffic.com/v4/Cameras/31192/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/31206/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/31243/snapshot.jpg": "placeholder",
+"https://api.algotraffic.com/v4/Cameras/31355/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/31360/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/31455/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/31529/snapshot.jpg": "placeholder",
-"https://api.algotraffic.com/v4/Cameras/31555/snapshot.jpg": "placeholder"
+"https://api.algotraffic.com/v4/Cameras/31555/snapshot.jpg": "placeholder",
+"https://api.algotraffic.com/v4/Cameras/3216/snapshot.jpg": "placeholder"
 }
 }

@@ -6708,5 +6708,15 @@
   "sha": "1d61a28185b3a48e",
   "first_seen": "2026-12-19T12:12:50Z",
   "state": "RI"
+ },
+ "64990:1cb0c094ad6e": {
+  "sha": "8ed9503763eaa259",
+  "first_seen": "2026-12-20T12:26:11Z",
+  "state": "WI"
+ },
+ "65168:1cb0c094ad6e": {
+  "sha": "ba951a005793a70b",
+  "first_seen": "2026-12-20T12:26:11Z",
+  "state": "WI"
  }
 }
