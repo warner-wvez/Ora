@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-20T17:34:21Z",
+"checked_at": "2026-12-20T21:48:27Z",
 "cameras": 2091,
 "counts": {
-"placeholder": 73
+"placeholder": 76
 },
 "status": {
 "https://udottraffic.utah.gov/map/Cctv/170413": "placeholder",
@@ -43,6 +43,7 @@
 "https://udottraffic.utah.gov/map/Cctv/178477": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/178522": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/178547": "placeholder",
+"https://udottraffic.utah.gov/map/Cctv/178559": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/178574": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/178752": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/178851": "placeholder",
@@ -54,6 +55,7 @@
 "https://udottraffic.utah.gov/map/Cctv/179386": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/179453": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/179550": "placeholder",
+"https://udottraffic.utah.gov/map/Cctv/179597": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/179617": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/179641": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/179658": "placeholder",
@@ -76,6 +78,7 @@
 "https://udottraffic.utah.gov/map/Cctv/180267": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/180281": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/180307": "placeholder",
+"https://udottraffic.utah.gov/map/Cctv/180319": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/180325": "placeholder",
 "https://udottraffic.utah.gov/map/Cctv/180374": "placeholder"
 }

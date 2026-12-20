@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-20T17:22:42Z",
+"checked_at": "2026-12-20T21:37:38Z",
 "cameras": 3636,
 "counts": {
-"placeholder": 738,
+"placeholder": 740,
 "frozen": 25,
 "offline": 12
 },
@@ -774,6 +774,8 @@
 "https://www.lakecountypassage.com/snapshots/Portable_PTZ_(Cell)_cctv_East_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/Portable_PTZ_(Cell)_cctv_West_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/River_@_Roberts_(Cell)_cctv_North_Leg.jpg": "frozen",
+"https://www.lakecountypassage.com/snapshots/Russell_@_Trumpet_(Cell)_cctv_East_Leg.jpg": "placeholder",
+"https://www.lakecountypassage.com/snapshots/Russell_@_Trumpet_(Cell)_cctv_West_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_IL_59_cctv_East_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_IL_59_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_IL_59_cctv_South_Leg.jpg": "placeholder",

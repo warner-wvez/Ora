@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-20T17:28:33Z",
+"checked_at": "2026-12-20T21:43:08Z",
 "cameras": 1790,
 "counts": {
-"placeholder": 173,
+"placeholder": 175,
 "frozen": 4,
 "offline": 3
 },
@@ -42,6 +42,8 @@
 "https://public.carsprogram.org/cameras/NYSDOT/R10_238.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/NYSDOT/R10_241.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/NYSDOT/R10_278.flv.png": "placeholder",
+"https://public.carsprogram.org/cameras/NYSDOT/R10_330.flv.png": "placeholder",
+"https://public.carsprogram.org/cameras/NYSDOT/R10_333.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/NYSDOT/R10_334.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/NYSDOT/R10_354.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/NYSDOT/R10_368.flv.png": "placeholder",
