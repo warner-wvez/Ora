@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-21T05:47:24Z",
+"checked_at": "2026-12-21T15:21:26Z",
 "cameras": 135,
 "counts": {
 "frozen": 7,
-"offline": 4,
+"offline": 5,
 "placeholder": 5
 },
 "status": {
@@ -22,6 +22,7 @@
 "https://www.dot.ri.gov/img/travel/camimages/4_04.6_S_CAM%20Exit%205%20-%20Rt%20102%20DMS.jpg": "offline",
 "https://www.dot.ri.gov/img/travel/camimages/95_34.4_S_CAM%20-%20Detriot%20Ave.jpg": "offline",
 "https://www.dot.ri.gov/img/travel/camimages/95_42.0_S_CAM%20-%20Central%20Ave.jpg": "offline",
+"https://www.dot.ri.gov/img/travel/camimages/Henderson%20Bridge%20EP%202.jpg": "offline",
 "https://www.dot.ri.gov/img/travel/camimages/Rt%20114%20%40%20Mink%20St%20DMS%20and%20Camera.jpg": "offline"
 }
 }

@@ -1,13 +1,12 @@
 {
-"checked_at": "2026-12-21T05:39:46Z",
+"checked_at": "2026-12-21T15:14:25Z",
 "cameras": 426,
 "counts": {
-"frozen": 4
+"frozen": 3
 },
 "status": {
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bowmans-301002-00-12-18-2026-22-45-3.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bowmans-301002-01-12-18-2026-22-45-3.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bowmans-301002-02-12-18-2026-22-30-3.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bowmans-301002-03-12-18-2026-22-30-3.jpg": "frozen"
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Essex-628000-00-12-20-2026-4-30-13.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Essex-628000-01-12-20-2026-4-15-6.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Essex-628000-02-12-20-2026-4-30-13.jpg": "frozen"
 }
 }
