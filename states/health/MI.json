@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-20T21:38:27Z",
+"checked_at": "2026-12-21T05:38:19Z",
 "cameras": 790,
 "counts": {
-"placeholder": 120,
+"placeholder": 122,
 "offline": 3
 },
 "status": {
@@ -22,6 +22,7 @@
 "https://micamerasimages.net/thumbs/internet_cam_045.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_046.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_047.flv.jpg": "placeholder",
+"https://micamerasimages.net/thumbs/internet_cam_049.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_053.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_054.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_058.flv.jpg": "placeholder",
@@ -31,6 +32,7 @@
 "https://micamerasimages.net/thumbs/internet_cam_071.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_072.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_073.flv.jpg": "placeholder",
+"https://micamerasimages.net/thumbs/internet_cam_074.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_077.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_082.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_084.flv.jpg": "placeholder",
@@ -38,11 +40,11 @@
 "https://micamerasimages.net/thumbs/internet_cam_089.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_092.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_098.flv.jpg": "placeholder",
-"https://micamerasimages.net/thumbs/internet_cam_117.flv.jpg": "placeholder",
+"https://micamerasimages.net/thumbs/internet_cam_108.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_144.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_145.flv.jpg": "placeholder",
+"https://micamerasimages.net/thumbs/internet_cam_155.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_156.flv.jpg": "placeholder",
-"https://micamerasimages.net/thumbs/internet_cam_166.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_182.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_188.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_199.flv.jpg": "placeholder",

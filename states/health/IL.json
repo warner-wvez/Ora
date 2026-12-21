@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-20T21:37:38Z",
+"checked_at": "2026-12-21T05:36:46Z",
 "cameras": 3636,
 "counts": {
-"placeholder": 740,
+"placeholder": 742,
 "frozen": 25,
 "offline": 12
 },
@@ -95,6 +95,10 @@
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_WB_Schick_4195180_-8815030_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_WB_Schick_4195180_-8815030_1_S.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_WB_Schick_4195180_-8815030_1_W.jpg": "placeholder",
+"https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_WB_Stearns_4197490_-8822280_1_E.jpg": "placeholder",
+"https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_WB_Stearns_4197490_-8822280_1_N.jpg": "placeholder",
+"https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_WB_Stearns_4197490_-8822280_1_S.jpg": "placeholder",
+"https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_WB_Stearns_4197490_-8822280_1_W.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_Harrison_4187370_-8765083_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_Harrison_4187371_-8765100_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_Harrison_4187397_-8765102_1_NONE.jpg": "placeholder",
@@ -774,8 +778,6 @@
 "https://www.lakecountypassage.com/snapshots/Portable_PTZ_(Cell)_cctv_East_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/Portable_PTZ_(Cell)_cctv_West_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/River_@_Roberts_(Cell)_cctv_North_Leg.jpg": "frozen",
-"https://www.lakecountypassage.com/snapshots/Russell_@_Trumpet_(Cell)_cctv_East_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/Russell_@_Trumpet_(Cell)_cctv_West_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_IL_59_cctv_East_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_IL_59_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_IL_59_cctv_South_Leg.jpg": "placeholder",
