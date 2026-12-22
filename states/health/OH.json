@@ -1,13 +1,14 @@
 {
-"checked_at": "2026-12-22T00:41:15Z",
+"checked_at": "2026-12-22T23:12:03Z",
 "cameras": 1123,
 "counts": {
 "frozen": 22,
-"offline": 1
+"offline": 3
 },
 "status": {
 "https://itscameras.dot.state.oh.us/images/CLE/CLE072.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CLE/CLE173-L.jpg": "frozen",
+"https://itscameras.dot.state.oh.us/images/CMH/CCTV2118.jpg": "offline",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH074.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH080.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH081.jpg": "frozen",
@@ -17,6 +18,7 @@
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_Bach_Buxton.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_at_I-275_SB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-28_at_I-275_NB.jpg": "frozen",
+"https://itscameras.dot.state.oh.us/images/dayton/US-35_at_Steve_Whalen_Blvd.jpg": "offline",
 "https://itscameras.dot.state.oh.us:443/images/CLE/CCTV3135.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CMH/CCTV2191.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CMH/I-70 at MM 88.jpg": "frozen",

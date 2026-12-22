@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-22T00:39:35Z",
+"checked_at": "2026-12-22T23:10:37Z",
 "cameras": 814,
 "counts": {
 "offline": 7,
-"placeholder": 9
+"placeholder": 10
 },
 "status": {
 "https://www.dot.nd.gov/travel-info/cameras/I29RP23.48MooretonOHNorth.jpg": "placeholder",
@@ -13,6 +13,7 @@
 "https://www.dot.nd.gov/travel-info/cameras/I29RP68.237Fargo19th&40thAveNPavement.jpg": "offline",
 "https://www.dot.nd.gov/travel-info/cameras/I94MileRP213TappenWest.jpg": "offline",
 "https://www.dot.nd.gov/travel-info/cameras/I94RP119Hailstonecenter.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/I94RP119Hailstonepavement.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/I94RP213TappenCenter.jpg": "offline",
 "https://www.dot.nd.gov/travel-info/cameras/I94RP213TappenEast.jpg": "offline",
 "https://www.dot.nd.gov/travel-info/cameras/I94RP213TappenPavement.jpg": "offline",
