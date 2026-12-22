@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-21T15:12:07Z",
-"cameras": 589,
+"checked_at": "2026-12-22T00:35:25Z",
+"cameras": 591,
 "counts": {
-"offline": 9,
-"placeholder": 18,
+"offline": 8,
+"placeholder": 11,
 "frozen": 1
 },
 "status": {
@@ -17,15 +17,7 @@
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K069SBC-04.jpg": "offline",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K069SBC-52.jpg": "offline",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K069SBIPC-66.jpg": "offline",
-"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K635SBC-15.jpg": "placeholder",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M070EBC-51A-LQ.jpg": "offline",
-"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M071NBIPC-20.jpg": "placeholder",
-"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M071NBIPC-21.jpg": "placeholder",
-"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M071SBIPC-02.jpg": "placeholder",
-"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M071SBIPC-22.jpg": "placeholder",
-"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M435SBC-09.jpg": "offline",
-"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M635SBC-03.jpg": "placeholder",
-"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M635SBIPC-05.jpg": "placeholder",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/PTCCTV0021-LQ.jpg": "placeholder",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/PTCCTV0022-LQ.jpg": "placeholder",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/PTCCTV0024-LQ.jpg": "placeholder",

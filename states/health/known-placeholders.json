@@ -6743,5 +6743,10 @@
   "sha": "5cbe1f4c492e7dd2",
   "first_seen": "2026-12-21T05:52:23Z",
   "state": "WI"
+ },
+ "64677:1cb0c094ad6e": {
+  "sha": "d273cb6b9cb4ed0f",
+  "first_seen": "2026-12-22T00:49:17Z",
+  "state": "WI"
  }
 }
