@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-22T23:19:46Z",
+"checked_at": "2026-12-23T06:16:39Z",
 "cameras": 1684,
 "counts": {
-"placeholder": 176,
+"placeholder": 177,
 "frozen": 1
 },
 "status": {
@@ -77,6 +77,7 @@
 "https://snapshot.vdotcameras.com/thumbs/HamptonRoads781.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/HamptonRoads782.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/HamptonRoads801.flv.png": "placeholder",
+"https://snapshot.vdotcameras.com/thumbs/HamptonRoads801A.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/HamptonRoads806.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/HamptonRoads807.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/HamptonRoads832.flv.png": "placeholder",
@@ -91,12 +92,11 @@
 "https://snapshot.vdotcameras.com/thumbs/NO0118.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/NO0153.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/NO0277.flv.png": "placeholder",
-"https://snapshot.vdotcameras.com/thumbs/NO0280.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/NO0291.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/NO0311.flv.png": "placeholder",
+"https://snapshot.vdotcameras.com/thumbs/NO0327.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/NO0374.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/NO0425.flv.png": "placeholder",
-"https://snapshot.vdotcameras.com/thumbs/NO0440.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/NO0487.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/NO0488.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/NO0489.flv.png": "placeholder",
@@ -135,6 +135,7 @@
 "https://snapshot.vdotcameras.com/thumbs/StauntonCCTVBus17N.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/StauntonCCTVI81MM223.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/StauntonCCTVUS638Freezeland.flv.png": "placeholder",
+"https://snapshot.vdotcameras.com/thumbs/StauntonI81MM277N.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/StauntonRT7RT601.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/StauntonUS250US640.flv.png": "placeholder",
 "https://snapshot.vdotcameras.com/thumbs/StauntonUS33Skyline.flv.png": "placeholder",
