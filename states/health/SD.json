@@ -1,12 +1,13 @@
 {
-"checked_at": "2026-12-23T06:13:04Z",
+"checked_at": "2026-12-23T14:06:09Z",
 "cameras": 707,
 "counts": {
-"offline": 4
+"offline": 5
 },
 "status": {
 "https://sd.cdn.iteris-atis.com/camera_images/CSDCRV/0/latest.jpg": "offline",
 "https://sd.cdn.iteris-atis.com/camera_images/CSDCRV/1/latest.jpg": "offline",
+"https://sd.cdn.iteris-atis.com/camera_images/CSDCRV/2/latest.jpg": "offline",
 "https://sd.cdn.iteris-atis.com/camera_images/CSDCRV/3/latest.jpg": "offline",
 "https://sd.cdn.iteris-atis.com/camera_images/CSDCRV/4/latest.jpg": "offline"
 }

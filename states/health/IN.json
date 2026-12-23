@@ -1,29 +1,30 @@
 {
-"checked_at": "2026-12-23T06:01:21Z",
+"checked_at": "2026-12-23T13:56:27Z",
 "cameras": 751,
 "counts": {
-"placeholder": 22
+"placeholder": 23
 },
 "status": {
 "https://public.carsprogram.org/cameras/IN/INDOT_101_epH0qAOMlaMwntWf.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_1048_Z4O30iTCv6QpTVD4.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_105_RkakK_oLLqcREt_C.flv.png": "placeholder",
+"https://public.carsprogram.org/cameras/IN/INDOT_1063_pTAwI7BGfS8TTGHZ.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_128_5etPzuqV-JHEsW1_.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_145_GsEVz2Iaz9awVYZI.flv.png": "placeholder",
+"https://public.carsprogram.org/cameras/IN/INDOT_158_1uWZSXga4AuesoeQ.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_165_piBDQtVc77jT1ej4.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_247_eaw1X3bmrhcXEdAn.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_34_LiwtLVu9OF7y_bKe.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_399_62W6SlSn1VHKECih.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_566_t2YvRMTY3pSFUTPv.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_634_vPPvjkJrDmE8y2Hi.flv.png": "placeholder",
-"https://public.carsprogram.org/cameras/IN/INDOT_647_f-ppRKQJFjUH1gYHu.flv.png": "placeholder",
-"https://public.carsprogram.org/cameras/IN/INDOT_655_JkWBQu0LTzNxVOra.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_678_tjkzOFqbJOtIzlMC.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_67_y3xkMi6oDpxDC4uW.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_719_k9pXCoMjALceg6QN.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_71_lgZk_8nOEsEmdGaY.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_728_2A0gfy2QXGvqzLN1.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_740_uHWumeBmnoFkxqGM.flv.png": "placeholder",
+"https://public.carsprogram.org/cameras/IN/INDOT_770_2HnSkyeVE01AZWpH.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_786_PBDtDphT95KO3a06.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_787_Mbc7e33NCab8GaH0.flv.png": "placeholder",
 "https://public.carsprogram.org/cameras/IN/INDOT_905_HF6-r96qvBooaRkI.flv.png": "placeholder"
