@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-23T13:56:20Z",
+"checked_at": "2026-12-23T23:05:23Z",
 "cameras": 3636,
 "counts": {
-"placeholder": 850,
-"frozen": 22,
+"placeholder": 847,
+"frozen": 21,
 "offline": 12
 },
 "status": {
@@ -101,7 +101,6 @@
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_Harrison_4187398_-8765090_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_I-190_4198302_-8785886_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_I-290_4186930_-8788490_1_NONE.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_I-55_4176052_-8788413_1_NONE.jpg": "frozen",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_EB_Van-Buren_4187650_-8764425_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_NB_I-290_4204000_-8803040_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_NB_I-90_4184335_-8763073_1_NONE.jpg": "placeholder",
@@ -842,9 +841,6 @@
 "https://www.lakecountypassage.com/snapshots/IL_60_@_Fish_Lake_Rd_(Wireless)_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/IL_60_@_Fish_Lake_Rd_(Wireless)_cctv_South_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/IL_60_@_Fish_Lake_Rd_(Wireless)_cctv_West_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/IL_83_@_Winchester_cctv_East_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/IL_83_@_Winchester_cctv_North_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/IL_83_@_Winchester_cctv_South_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/Midlothian_@_Gilmer_cctv_East_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/Midlothian_@_Gilmer_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/Midlothian_@_Gilmer_cctv_South_Leg.jpg": "placeholder",

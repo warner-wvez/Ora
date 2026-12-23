@@ -1,15 +1,13 @@
 {
-"checked_at": "2026-12-23T14:10:38Z",
+"checked_at": "2026-12-23T23:19:22Z",
 "cameras": 495,
 "counts": {
-"placeholder": 6
+"placeholder": 4
 },
 "status": {
-"https://511wi.gov/map/Cctv/1153": "placeholder",
-"https://511wi.gov/map/Cctv/1300": "placeholder",
+"https://511wi.gov/map/Cctv/1278": "placeholder",
 "https://511wi.gov/map/Cctv/1415": "placeholder",
 "https://511wi.gov/map/Cctv/1416": "placeholder",
-"https://511wi.gov/map/Cctv/1417": "placeholder",
-"https://511wi.gov/map/Cctv/1436": "placeholder"
+"https://511wi.gov/map/Cctv/1417": "placeholder"
 }
 }

@@ -1,6 +1,12 @@
 {
-"checked_at": "2026-12-23T13:59:17Z",
+"checked_at": "2026-12-23T23:08:00Z",
 "cameras": 426,
-"counts": {},
-"status": {}
+"counts": {
+"frozen": 3
+},
+"status": {
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Sioux-Pass-302004-00-12-22-2026-15-30-9.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Sioux-Pass-302004-01-12-22-2026-15-30-9.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Sioux-Pass-302004-02-12-22-2026-15-30-9.jpg": "frozen"
+}
 }
