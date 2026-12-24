@@ -1,11 +1,13 @@
 {
-"checked_at": "2026-12-24T06:04:09Z",
+"checked_at": "2026-12-24T14:01:25Z",
 "cameras": 591,
 "counts": {
+"frozen": 1,
 "offline": 8,
 "placeholder": 14
 },
 "status": {
+"https://kscam.carsprogram.org/KDOT_540000_IMAGE001.JPG": "frozen",
 "https://kscam.carsprogram.org/snapshots/5-015-0695-2-K-15&Venture.jpeg": "offline",
 "https://kscam.carsprogram.org/snapshots/GEN_1-040-3841-2-K-10atWakarusa.jpeg": "placeholder",
 "https://kscam.carsprogram.org/snapshots/GEN_C25-0009-C25-0009.jpeg": "placeholder",

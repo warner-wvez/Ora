@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-24T06:13:40Z",
+"checked_at": "2026-12-24T14:11:26Z",
 "cameras": 800,
 "counts": {
-"placeholder": 36
+"placeholder": 35
 },
 "status": {
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/10016.flv.png": "placeholder",
@@ -17,7 +17,6 @@
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/10502.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/10505.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/10543.flv.png": "placeholder",
-"https://scdotsnap.us-east-1.skyvdn.com/thumbs/10602.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/30034.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/40009.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/40022.flv.png": "placeholder",
@@ -25,6 +24,7 @@
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/40050.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/40052.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/40080.flv.png": "placeholder",
+"https://scdotsnap.us-east-1.skyvdn.com/thumbs/50213.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/50218.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/50232.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/60035.flv.png": "placeholder",
@@ -37,7 +37,6 @@
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/60212.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/60508.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/60511.flv.png": "placeholder",
-"https://scdotsnap.us-east-1.skyvdn.com/thumbs/60512.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/60513.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/80033.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/86376.flv.png": "placeholder"

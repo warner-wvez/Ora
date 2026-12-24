@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-24T06:10:11Z",
+"checked_at": "2026-12-24T14:07:31Z",
 "cameras": 1123,
 "counts": {
-"frozen": 23
+"frozen": 22
 },
 "status": {
 "https://itscameras.dot.state.oh.us/images/CLE/CLE072.jpg": "frozen",
@@ -23,7 +23,6 @@
 "https://itscameras.dot.state.oh.us:443/images/D03/D03-033.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05_027.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05_027_1.jpg": "frozen",
-"https://itscameras.dot.state.oh.us:443/images/D10/D10-004.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/3rd_CWB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/SR-125_Merwin_Ten_Mile.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/SR-125_Thriftway.jpg": "frozen",
