@@ -1,15 +1,14 @@
 {
-"checked_at": "2026-12-23T23:07:46Z",
+"checked_at": "2026-12-24T06:05:46Z",
 "cameras": 934,
 "counts": {
-"offline": 6
+"offline": 5
 },
 "status": {
-"https://streaminglym1.mdottraffic.com/thumbnail?application=rtplive&streamname=051203.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
 "https://streaminglym2.mdottraffic.com/thumbnail?application=rtplive&streamname=052107.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
 "https://streamingshvn2.mdottraffic.com/thumbnail?application=rtplive&streamname=041906.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
 "https://streamingshvn2.mdottraffic.com/thumbnail?application=rtplive&streamname=041907.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
 "https://streamingshvn2.mdottraffic.com/thumbnail?application=rtplive&streamname=043306.stream&size=640x480&format=jpg&fitmode=stretch": "offline",
-"https://streamingshvn3.mdottraffic.com/thumbnail?application=rtplive&streamname=041103.stream&size=640x480&format=jpg&fitmode=stretch": "offline"
+"https://streamingshvn2.mdottraffic.com/thumbnail?application=rtplive&streamname=110405.stream&size=640x480&format=jpg&fitmode=stretch": "offline"
 }
 }
