@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-24T14:00:59Z",
+"checked_at": "2026-12-24T22:55:58Z",
 "cameras": 3636,
 "counts": {
-"placeholder": 853,
-"frozen": 20,
+"placeholder": 855,
+"frozen": 19,
 "offline": 12
 },
 "status": {
@@ -108,7 +108,6 @@
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_NEB_I-57_4159614_-8771628_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_NEB_I-57_4160161_-8770909_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SB_I-290_4201220_-8802991_1_NONE.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SB_I-290_4204263_-8803107_1_NONE.jpg": "frozen",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SB_I-57_4156839_-8774291_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SB_I-90_4180342_-8763218_1_NONE.jpg": "frozen",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SB_I-90_4186990_-8764490_1_NONE.jpg": "placeholder",
@@ -682,6 +681,8 @@
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_8_St-Clair_WB_I-64_3862069_-9008141_1_W.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_9_Williamson_NB_I-57_3778247_-8894546_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_9_Williamson_NB_I-57_3778247_-8894546_1_S.jpg": "placeholder",
+"https://cctv.travelmidwest.com/snapshots/IL-ISTHA_1_Cook_SEB_I-294_4174240_-8783270_1_N.jpg": "placeholder",
+"https://cctv.travelmidwest.com/snapshots/IL-ISTHA_1_Cook_SEB_I-294_4174240_-8783270_1_S.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-ISTHA_1_Cook_WB_I-294_4157909_-8763220_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-ISTHA_1_Cook_WB_I-294_4157909_-8763220_1_S.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-ISTHA_1_Cook_WB_I-90_4206409_-8807669_1_E.jpg": "placeholder",
