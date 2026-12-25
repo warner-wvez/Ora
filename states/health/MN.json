@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-25T13:45:05Z",
+"checked_at": "2026-12-25T22:56:55Z",
 "cameras": 1916,
 "counts": {
-"offline": 34,
-"frozen": 20
+"offline": 36,
+"frozen": 21
 },
 "status": {
 "https://public.carsprogram.org/cameras/MN/C040": "offline",
@@ -20,8 +20,10 @@
 "https://public.carsprogram.org/cameras/MN/C30040": "offline",
 "https://public.carsprogram.org/cameras/MN/C30041": "offline",
 "https://public.carsprogram.org/cameras/MN/C30053": "offline",
+"https://public.carsprogram.org/cameras/MN/C30125": "offline",
 "https://public.carsprogram.org/cameras/MN/C30194": "offline",
 "https://public.carsprogram.org/cameras/MN/C30216": "offline",
+"https://public.carsprogram.org/cameras/MN/C30231": "offline",
 "https://public.carsprogram.org/cameras/MN/C30235": "offline",
 "https://public.carsprogram.org/cameras/MN/C30239": "offline",
 "https://public.carsprogram.org/cameras/MN/C30244": "offline",
@@ -29,12 +31,12 @@
 "https://public.carsprogram.org/cameras/MN/C30314": "offline",
 "https://public.carsprogram.org/cameras/MN/C30373-v3": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30378-v1": "frozen",
-"https://public.carsprogram.org/cameras/MN/C30378-v2": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30378-v3": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30378-v4": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30466-v3": "offline",
 "https://public.carsprogram.org/cameras/MN/C30477": "offline",
 "https://public.carsprogram.org/cameras/MN/C30537": "offline",
+"https://public.carsprogram.org/cameras/MN/C30576": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30611": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30617": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30701": "offline",
@@ -46,6 +48,7 @@
 "https://public.carsprogram.org/cameras/MN/C4715": "frozen",
 "https://public.carsprogram.org/cameras/MN/C656": "frozen",
 "https://public.carsprogram.org/cameras/MN/C711": "frozen",
+"https://public.carsprogram.org/cameras/MN/C75-01": "frozen",
 "https://public.carsprogram.org/cameras/MN/C851": "frozen",
 "https://public.carsprogram.org/cameras/MN/C9001": "frozen",
 "https://public.carsprogram.org/cameras/MN/C9003": "frozen",

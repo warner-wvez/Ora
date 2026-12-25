@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-25T13:52:46Z",
+"checked_at": "2026-12-25T23:06:31Z",
 "cameras": 800,
 "counts": {
-"placeholder": 37
+"placeholder": 34
 },
 "status": {
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/10016.flv.png": "placeholder",
@@ -10,11 +10,10 @@
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/10180.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/10187.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/10193.flv.png": "placeholder",
-"https://scdotsnap.us-east-1.skyvdn.com/thumbs/10196.flv.png": "placeholder",
-"https://scdotsnap.us-east-1.skyvdn.com/thumbs/10264.flv.png": "placeholder",
+"https://scdotsnap.us-east-1.skyvdn.com/thumbs/10258.flv.png": "placeholder",
+"https://scdotsnap.us-east-1.skyvdn.com/thumbs/10305.flv.png": "placeholder",
+"https://scdotsnap.us-east-1.skyvdn.com/thumbs/10306.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/10315.flv.png": "placeholder",
-"https://scdotsnap.us-east-1.skyvdn.com/thumbs/10505.flv.png": "placeholder",
-"https://scdotsnap.us-east-1.skyvdn.com/thumbs/10536.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/10543.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/30034.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/40009.flv.png": "placeholder",
@@ -36,9 +35,7 @@
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/60119.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/60204.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/60209.flv.png": "placeholder",
-"https://scdotsnap.us-east-1.skyvdn.com/thumbs/60504.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/60508.flv.png": "placeholder",
-"https://scdotsnap.us-east-1.skyvdn.com/thumbs/60511.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/60513.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/80033.flv.png": "placeholder",
 "https://scdotsnap.us-east-1.skyvdn.com/thumbs/86376.flv.png": "placeholder"

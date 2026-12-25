@@ -1,12 +1,13 @@
 {
-"checked_at": "2026-12-25T13:52:05Z",
+"checked_at": "2026-12-25T23:05:50Z",
 "cameras": 135,
 "counts": {
 "frozen": 7,
 "offline": 4,
-"placeholder": 9
+"placeholder": 10
 },
 "status": {
+"https://www.dot.ri.gov/img/travel/camimages/1-02%20Rt%201%20%40%20Rt%20402%20Frenchtown%20Rd.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/138_32.9_W_CAM%20Admiral%20Kalbfus%20at%20Halsey%20St.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/138_34.4_W_CAM%20Rt%20114%20%40%20Rt%20138.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/138_34.8_E_CAM%20Rt%20138%20%40%20Rt%20214.jpg": "placeholder",
