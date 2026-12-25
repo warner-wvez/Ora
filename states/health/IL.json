@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-24T22:55:58Z",
+"checked_at": "2026-12-25T06:00:34Z",
 "cameras": 3636,
 "counts": {
-"placeholder": 855,
+"placeholder": 849,
 "frozen": 19,
 "offline": 12
 },
@@ -681,8 +681,6 @@
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_8_St-Clair_WB_I-64_3862069_-9008141_1_W.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_9_Williamson_NB_I-57_3778247_-8894546_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD4_9_Williamson_NB_I-57_3778247_-8894546_1_S.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-ISTHA_1_Cook_SEB_I-294_4174240_-8783270_1_N.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-ISTHA_1_Cook_SEB_I-294_4174240_-8783270_1_S.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-ISTHA_1_Cook_WB_I-294_4157909_-8763220_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-ISTHA_1_Cook_WB_I-294_4157909_-8763220_1_S.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-ISTHA_1_Cook_WB_I-90_4206409_-8807669_1_E.jpg": "placeholder",
@@ -823,10 +821,6 @@
 "https://www.lakecountypassage.com/snapshots/IL_173_@_Deep_Lake_(Wireless)_cctv_North_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/IL_173_@_Deep_Lake_(Wireless)_cctv_South_Leg.jpg": "frozen",
 "https://www.lakecountypassage.com/snapshots/IL_173_@_Deep_Lake_(Wireless)_cctv_West_Leg.jpg": "frozen",
-"https://www.lakecountypassage.com/snapshots/IL_173_@_Savage_cctv_East_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/IL_173_@_Savage_cctv_North_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/IL_173_@_Savage_cctv_South_Leg.jpg": "placeholder",
-"https://www.lakecountypassage.com/snapshots/IL_173_@_Savage_cctv_West_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/IL_176_@_Gilmer_cctv_East_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/IL_176_@_Gilmer_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/IL_176_@_Gilmer_cctv_South_Leg.jpg": "placeholder",

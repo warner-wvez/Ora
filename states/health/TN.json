@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-24T23:10:59Z",
+"checked_at": "2026-12-25T06:10:14Z",
 "cameras": 674,
 "counts": {
-"placeholder": 14
+"placeholder": 12
 },
 "status": {
 "https://tnsnapshots.com/thumbs/R1_041.flv.png": "placeholder",
@@ -15,9 +15,7 @@
 "https://tnsnapshots.com/thumbs/R3_266.flv.png": "placeholder",
 "https://tnsnapshots.com/thumbs/R3_MobileTrailer_003.flv.png": "placeholder",
 "https://tnsnapshots.com/thumbs/R3_MobileTrailer_004.flv.png": "placeholder",
-"https://tnsnapshots.com/thumbs/R4_015.flv.png": "placeholder",
 "https://tnsnapshots.com/thumbs/R4_101.flv.png": "placeholder",
-"https://tnsnapshots.com/thumbs/R4_110.flv.png": "placeholder",
-"https://tnsnapshots.com/thumbs/R4_205.flv.png": "placeholder"
+"https://tnsnapshots.com/thumbs/R4_110.flv.png": "placeholder"
 }
 }
