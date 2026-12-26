@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-26T13:07:56Z",
+"checked_at": "2026-12-26T21:55:44Z",
 "cameras": 1123,
 "counts": {
-"frozen": 22,
+"frozen": 24,
 "offline": 1
 },
 "status": {
@@ -17,7 +17,6 @@
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_Bach_Buxton.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_at_I-275_SB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-28_at_I-275_NB.jpg": "frozen",
-"https://itscameras.dot.state.oh.us/images/dayton/US-35_at_East_of_I-675.jpg": "offline",
 "https://itscameras.dot.state.oh.us:443/images/CLE/CCTV3135.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CMH/CCTV2191.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CMH/I-70 at MM 88.jpg": "frozen",
@@ -25,6 +24,9 @@
 "https://itscameras.dot.state.oh.us:443/images/D03/D03-033.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05_027.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05_027_1.jpg": "frozen",
+"https://itscameras.dot.state.oh.us:443/images/D09/US-23_2nd.jpg": "offline",
+"https://itscameras.dot.state.oh.us:443/images/D09/d09-007.jpg": "frozen",
+"https://itscameras.dot.state.oh.us:443/images/D09/d09-008.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/3rd_CWB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/SR-125_Merwin_Ten_Mile.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/SR-125_Thriftway.jpg": "frozen",
