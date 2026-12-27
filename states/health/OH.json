@@ -1,11 +1,13 @@
 {
-"checked_at": "2026-12-27T05:51:18Z",
+"checked_at": "2026-12-27T13:19:33Z",
 "cameras": 1123,
 "counts": {
-"frozen": 25
+"frozen": 25,
+"offline": 1
 },
 "status": {
 "https://itscameras.dot.state.oh.us/images/CLE/CLE072.jpg": "frozen",
+"https://itscameras.dot.state.oh.us/images/CLE/CLE098-L.jpg": "offline",
 "https://itscameras.dot.state.oh.us/images/CLE/CLE173-L.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CLE/I-77_at_Wallings_Rd.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH074.jpg": "frozen",

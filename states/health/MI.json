@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-27T05:45:41Z",
+"checked_at": "2026-12-27T13:14:23Z",
 "cameras": 790,
 "counts": {
 "offline": 4,
-"placeholder": 162
+"placeholder": 161
 },
 "status": {
 "https://mdotjboss.state.mi.us/docs/drive/camfiles/rwis/2684.jpg": "offline",
@@ -32,7 +32,6 @@
 "https://micamerasimages.net/thumbs/internet_cam_026.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_031.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_036.flv.jpg": "placeholder",
-"https://micamerasimages.net/thumbs/internet_cam_041.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_045.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_046.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_047.flv.jpg": "placeholder",
@@ -57,9 +56,8 @@
 "https://micamerasimages.net/thumbs/internet_cam_117.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_144.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_145.flv.jpg": "placeholder",
-"https://micamerasimages.net/thumbs/internet_cam_153.flv.jpg": "placeholder",
-"https://micamerasimages.net/thumbs/internet_cam_154.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_156.flv.jpg": "placeholder",
+"https://micamerasimages.net/thumbs/internet_cam_158.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_182.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_188.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/internet_cam_199.flv.jpg": "placeholder",
@@ -137,6 +135,7 @@
 "https://micamerasimages.net/thumbs/semtoc_cam_340.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/semtoc_cam_349.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/semtoc_cam_358.flv.jpg": "placeholder",
+"https://micamerasimages.net/thumbs/semtoc_cam_360.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/semtoc_cam_369.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/semtoc_cam_370.flv.jpg": "placeholder",
 "https://micamerasimages.net/thumbs/semtoc_cam_382.flv.jpg": "placeholder",

@@ -6778,5 +6778,25 @@
   "sha": "e4a70aec9912eb86",
   "first_seen": "2026-12-27T06:00:23Z",
   "state": "WI"
+ },
+ "39881:3b96ff840bd5": {
+  "sha": "9ddebeb74aab3eb2",
+  "first_seen": "2026-12-27T13:22:52Z",
+  "state": "RI"
+ },
+ "64959:1cb0c094ad6e": {
+  "sha": "e7596468e93b8014",
+  "first_seen": "2026-12-27T13:25:47Z",
+  "state": "WI"
+ },
+ "64937:1cb0c094ad6e": {
+  "sha": "acefc6f126fd5b75",
+  "first_seen": "2026-12-27T13:25:47Z",
+  "state": "WI"
+ },
+ "64852:1cb0c094ad6e": {
+  "sha": "1683578719dcc0a1",
+  "first_seen": "2026-12-27T13:25:47Z",
+  "state": "WI"
  }
 }

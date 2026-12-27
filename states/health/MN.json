@@ -1,15 +1,14 @@
 {
-"checked_at": "2026-12-27T05:46:02Z",
+"checked_at": "2026-12-27T13:14:48Z",
 "cameras": 1916,
 "counts": {
 "offline": 38,
-"frozen": 25
+"frozen": 22
 },
 "status": {
 "https://public.carsprogram.org/cameras/MN/C040": "offline",
 "https://public.carsprogram.org/cameras/MN/C051": "offline",
 "https://public.carsprogram.org/cameras/MN/C052": "offline",
-"https://public.carsprogram.org/cameras/MN/C1109": "offline",
 "https://public.carsprogram.org/cameras/MN/C1324": "offline",
 "https://public.carsprogram.org/cameras/MN/C1493": "offline",
 "https://public.carsprogram.org/cameras/MN/C1543": "offline",
@@ -29,15 +28,14 @@
 "https://public.carsprogram.org/cameras/MN/C30239": "offline",
 "https://public.carsprogram.org/cameras/MN/C30244": "offline",
 "https://public.carsprogram.org/cameras/MN/C30264": "offline",
+"https://public.carsprogram.org/cameras/MN/C30275": "offline",
 "https://public.carsprogram.org/cameras/MN/C30298-v5": "offline",
 "https://public.carsprogram.org/cameras/MN/C30314": "offline",
 "https://public.carsprogram.org/cameras/MN/C30373-v3": "frozen",
-"https://public.carsprogram.org/cameras/MN/C30378-v1": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30378-v2": "frozen",
-"https://public.carsprogram.org/cameras/MN/C30378-v3": "frozen",
-"https://public.carsprogram.org/cameras/MN/C30378-v4": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30466-v3": "offline",
 "https://public.carsprogram.org/cameras/MN/C30477": "offline",
+"https://public.carsprogram.org/cameras/MN/C30507": "frozen",
 "https://public.carsprogram.org/cameras/MN/C30537": "offline",
 "https://public.carsprogram.org/cameras/MN/C30576": "frozen",
 "https://public.carsprogram.org/cameras/MN/C3061": "frozen",
@@ -67,7 +65,6 @@
 "https://public.carsprogram.org/cameras/MN/C9426": "frozen",
 "https://public.carsprogram.org/cameras/MN/D6-C005": "frozen",
 "https://public.carsprogram.org/cameras/MN/D6-C007": "frozen",
-"https://public.carsprogram.org/cameras/MN/D6-C103": "offline",
-"https://public.carsprogram.org/cameras/MN/D6-C6026": "frozen"
+"https://public.carsprogram.org/cameras/MN/D6-C103": "offline"
 }
 }

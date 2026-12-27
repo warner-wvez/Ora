@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-27T05:49:36Z",
+"checked_at": "2026-12-27T13:18:24Z",
 "cameras": 1064,
 "counts": {
-"offline": 60,
+"offline": 61,
 "frozen": 1
 },
 "status": {
@@ -57,6 +57,7 @@
 "https://dot511.nebraska.gov/images/vid-008091015-01.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-008091015-05.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-opstrailer2.jpg": "offline",
+"https://dot511.nebraska.gov/images/vid-opstrailer3.jpg": "offline",
 "https://public.carsprogram.org/cameras/NE/Snapshots": "offline",
 "https://public.carsprogram.org/cameras/NE/Snapshots/images/vid-003030379-02.jpg": "offline",
 "https://public.carsprogram.org/cameras/NE/Snapshots/vid-003015127-01.jpg": "offline",

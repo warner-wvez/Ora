@@ -1,12 +1,13 @@
 {
-"checked_at": "2026-12-27T05:54:54Z",
+"checked_at": "2026-12-27T13:22:52Z",
 "cameras": 135,
 "counts": {
 "frozen": 7,
 "offline": 4,
-"placeholder": 8
+"placeholder": 9
 },
 "status": {
+"https://www.dot.ri.gov/img/travel/camimages/1-07%20Rt%201%20S%20%40%20Government%20Center.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/138_32.9_W_CAM%20Admiral%20Kalbfus%20at%20Halsey%20St.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/138_34.4_W_CAM%20Rt%20114%20%40%20Rt%20138.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/138_34.8_E_CAM%20Rt%20138%20%40%20Rt%20214.jpg": "placeholder",
