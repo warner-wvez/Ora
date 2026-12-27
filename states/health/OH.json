@@ -1,20 +1,21 @@
 {
-"checked_at": "2026-12-27T13:19:33Z",
+"checked_at": "2026-12-27T22:23:55Z",
 "cameras": 1123,
 "counts": {
 "frozen": 25,
-"offline": 1
+"offline": 2
 },
 "status": {
 "https://itscameras.dot.state.oh.us/images/CLE/CLE072.jpg": "frozen",
-"https://itscameras.dot.state.oh.us/images/CLE/CLE098-L.jpg": "offline",
 "https://itscameras.dot.state.oh.us/images/CLE/CLE173-L.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CLE/I-77_at_Wallings_Rd.jpg": "frozen",
+"https://itscameras.dot.state.oh.us/images/CMH/CMH057-L.jpg": "offline",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH074.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH080.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH081.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/I-70_at_Kelton_Ave.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/CCTV042a.jpg": "frozen",
+"https://itscameras.dot.state.oh.us/images/artimis/CCTV4160.jpg": "offline",
 "https://itscameras.dot.state.oh.us/images/artimis/Liberty_Way_at_I-75NB_Ramp.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_Bach_Buxton.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/artimis/SR-125_at_I-275_SB.jpg": "frozen",

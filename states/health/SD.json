@@ -1,13 +1,11 @@
 {
-"checked_at": "2026-12-27T13:23:06Z",
+"checked_at": "2026-12-27T22:27:33Z",
 "cameras": 707,
 "counts": {
-"frozen": 12,
-"offline": 5
+"offline": 5,
+"frozen": 8
 },
 "status": {
-"https://sd.cdn.iteris-atis.com/camera_images/CSDCON/0/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/CSDCON/1/latest.jpg": "frozen",
 "https://sd.cdn.iteris-atis.com/camera_images/CSDCRV/0/latest.jpg": "offline",
 "https://sd.cdn.iteris-atis.com/camera_images/CSDCRV/1/latest.jpg": "offline",
 "https://sd.cdn.iteris-atis.com/camera_images/CSDCRV/2/latest.jpg": "offline",
@@ -17,8 +15,6 @@
 "https://sd.cdn.iteris-atis.com/camera_images/CSDMHE/3/latest.jpg": "frozen",
 "https://sd.cdn.iteris-atis.com/camera_images/CSDMHE/4/latest.jpg": "frozen",
 "https://sd.cdn.iteris-atis.com/camera_images/CSDMHE/5/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDCSR/1/latest.jpg": "frozen",
-"https://sd.cdn.iteris-atis.com/camera_images/SDCSR/3/latest.jpg": "frozen",
 "https://sd.cdn.iteris-atis.com/camera_images/SDKIM/0/latest.jpg": "frozen",
 "https://sd.cdn.iteris-atis.com/camera_images/SDKIM/1/latest.jpg": "frozen",
 "https://sd.cdn.iteris-atis.com/camera_images/SDKIM/2/latest.jpg": "frozen",
