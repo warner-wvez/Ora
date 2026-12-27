@@ -1,13 +1,13 @@
 {
-"checked_at": "2026-12-26T21:55:44Z",
+"checked_at": "2026-12-27T05:51:18Z",
 "cameras": 1123,
 "counts": {
-"frozen": 24,
-"offline": 1
+"frozen": 25
 },
 "status": {
 "https://itscameras.dot.state.oh.us/images/CLE/CLE072.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CLE/CLE173-L.jpg": "frozen",
+"https://itscameras.dot.state.oh.us/images/CLE/I-77_at_Wallings_Rd.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH074.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH080.jpg": "frozen",
 "https://itscameras.dot.state.oh.us/images/CMH/CMH081.jpg": "frozen",
@@ -24,7 +24,6 @@
 "https://itscameras.dot.state.oh.us:443/images/D03/D03-033.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05_027.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D05/D05_027_1.jpg": "frozen",
-"https://itscameras.dot.state.oh.us:443/images/D09/US-23_2nd.jpg": "offline",
 "https://itscameras.dot.state.oh.us:443/images/D09/d09-007.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D09/d09-008.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/artimis/3rd_CWB.jpg": "frozen",
