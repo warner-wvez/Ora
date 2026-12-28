@@ -25,7 +25,7 @@
  "UT": {
   "name": "Utah",
   "file": "states/UT.json",
-  "count": 2093,
+  "count": 2097,
   "center": [
    -111.7,
    39.9
@@ -148,7 +148,7 @@
  "CO": {
   "name": "Colorado",
   "file": "states/CO.json",
-  "count": 1001,
+  "count": 996,
   "center": [
    -105.5,
    39.0
@@ -159,7 +159,7 @@
  "IA": {
   "name": "Iowa",
   "file": "states/IA.json",
-  "count": 839,
+  "count": 837,
   "center": [
    -93.5,
    42.0
@@ -181,7 +181,7 @@
  "IN": {
   "name": "Indiana",
   "file": "states/IN.json",
-  "count": 787,
+  "count": 789,
   "center": [
    -86.3,
    39.9
@@ -192,7 +192,7 @@
  "KS": {
   "name": "Kansas",
   "file": "states/KS.json",
-  "count": 614,
+  "count": 608,
   "center": [
    -98.3,
    38.5
@@ -247,7 +247,7 @@
  "OH": {
   "name": "Ohio",
   "file": "states/OH.json",
-  "count": 1123,
+  "count": 1120,
   "center": [
    -82.8,
    40.3
@@ -281,7 +281,7 @@
  "NY": {
   "name": "New York",
   "file": "states/NY.json",
-  "count": 1775,
+  "count": 1776,
   "center": [
    -75.5,
    42.9
@@ -292,7 +292,7 @@
  "DE": {
   "name": "Delaware",
   "file": "states/DE.json",
-  "count": 380,
+  "count": 381,
   "center": [
    -75.45,
    39.1
@@ -326,7 +326,7 @@
  "OK": {
   "name": "Oklahoma",
   "file": "states/OK.json",
-  "count": 218,
+  "count": 220,
   "center": [
    -97.5,
    35.5
@@ -370,7 +370,7 @@
  "SD": {
   "name": "South Dakota",
   "file": "states/SD.json",
-  "count": 179,
+  "count": 175,
   "center": [
    -100.3,
    44.4
@@ -425,7 +425,7 @@
  "AL": {
   "name": "Alabama",
   "file": "states/AL.json",
-  "count": 641,
+  "count": 637,
   "center": [
    -86.8,
    32.8
@@ -447,7 +447,7 @@
  "SC": {
   "name": "South Carolina",
   "file": "states/SC.json",
-  "count": 800,
+  "count": 801,
   "center": [
    -80.9,
    33.9
@@ -502,7 +502,7 @@
  "HI": {
   "name": "Hawaii",
   "file": "states/HI.json",
-  "count": 336,
+  "count": 337,
   "center": [
    -157.7,
    21.1
