@@ -1,11 +1,16 @@
 {
-"checked_at": "2026-12-28T22:32:35Z",
+"checked_at": "2026-12-29T07:09:24Z",
 "cameras": 814,
 "counts": {
 "offline": 7,
-"placeholder": 10
+"placeholder": 15
 },
 "status": {
+"https://www.dot.nd.gov/travel-info/cameras/I29RP217PembinaBorder.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/I29RP217PembinaCenter.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/I29RP217PembinaNorth.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/I29RP217PembinaPavement.jpg": "placeholder",
+"https://www.dot.nd.gov/travel-info/cameras/I29RP217PembinaSouth.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/I29RP23.48MooretonOHNorth.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/I29RP23.48MooretonOHPavement.jpg": "placeholder",
 "https://www.dot.nd.gov/travel-info/cameras/I29RP23.48MooretonOHSouth.jpg": "placeholder",
