@@ -6803,5 +6803,15 @@
   "sha": "b03015a5adbfaf64",
   "first_seen": "2026-12-28T06:19:06Z",
   "state": "CO"
+ },
+ "9607:dbdf3c4d597a": {
+  "sha": "6e887ee90123c4cf",
+  "first_seen": "2026-12-29T20:00:27Z",
+  "state": "MA"
+ },
+ "65037:1cb0c094ad6e": {
+  "sha": "60024b9e72b73ee5",
+  "first_seen": "2026-12-29T20:11:46Z",
+  "state": "WI"
  }
 }

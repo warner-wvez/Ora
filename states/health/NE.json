@@ -1,12 +1,13 @@
 {
-"checked_at": "2026-12-29T07:09:46Z",
+"checked_at": "2026-12-29T20:04:09Z",
 "cameras": 1067,
 "counts": {
-"offline": 64
+"offline": 66
 },
 "status": {
 "https://dot511.nebraska.gov/images/vid-001077003-03.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-001077058-00.jpg": "offline",
+"https://dot511.nebraska.gov/images/vid-001077062-00.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-002006363-00.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-00200636420-00.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-002370134100-00.jpg": "offline",
@@ -20,12 +21,14 @@
 "https://dot511.nebraska.gov/images/vid-003051036-04.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-003051036-05.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-003051036-06.jpg": "offline",
+"https://dot511.nebraska.gov/images/vid-004080270-00.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-004081006-00.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-005080020-04.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-005080020-05.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-005080020-06.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-005080020-07.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-005080020-08.jpg": "offline",
+"https://dot511.nebraska.gov/images/vid-005080101-09.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-006030200-01.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-006030200-02.jpg": "offline",
 "https://dot511.nebraska.gov/images/vid-006030200-03.jpg": "offline",
@@ -63,7 +66,6 @@
 "https://public.carsprogram.org/cameras/NE/Snapshots": "offline",
 "https://public.carsprogram.org/cameras/NE/Snapshots/images/vid-003030379-02.jpg": "offline",
 "https://public.carsprogram.org/cameras/NE/Snapshots/vid-003015127-01.jpg": "offline",
-"https://public.carsprogram.org/cameras/NE/Snapshots/vid-003056020-01.jpg": "offline",
 "https://public.carsprogram.org/cameras/NE/Snapshots/vid-003077187-01.jpg": "offline",
 "https://public.carsprogram.org/cameras/NE/Snapshots/vid-003081117-06.jpg": "offline",
 "https://public.carsprogram.org/cameras/NE/Snapshots/vid-003275066-02.jpg": "offline",
