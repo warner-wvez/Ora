@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-30T06:14:16Z",
+"checked_at": "2026-12-30T14:18:08Z",
 "cameras": 637,
 "counts": {
 "placeholder": 25
@@ -28,7 +28,7 @@
 "https://api.algotraffic.com/v4/Cameras/31192/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/31206/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/31243/snapshot.jpg": "placeholder",
-"https://api.algotraffic.com/v4/Cameras/31357/snapshot.jpg": "placeholder",
+"https://api.algotraffic.com/v4/Cameras/31360/snapshot.jpg": "placeholder",
 "https://api.algotraffic.com/v4/Cameras/3222/snapshot.jpg": "placeholder"
 }
 }
