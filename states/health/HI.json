@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-29T19:58:03Z",
+"checked_at": "2026-12-30T06:17:30Z",
 "cameras": 337,
 "counts": {
-"placeholder": 30
+"placeholder": 29
 },
 "status": {
 "https://cctv.cdn.goakamai.org/SnapShot/320x240/TL-0003.jpg": "placeholder",
@@ -19,7 +19,6 @@
 "https://cctv.cdn.goakamai.org/SnapShot/320x240/TL-0305.jpg": "placeholder",
 "https://cctv.cdn.goakamai.org/SnapShot/320x240/TL-0311.jpg": "placeholder",
 "https://cctv.cdn.goakamai.org/SnapShot/320x240/TL-0314.jpg": "placeholder",
-"https://cctv.cdn.goakamai.org/SnapShot/320x240/TL-0324.jpg": "placeholder",
 "https://cctv.cdn.goakamai.org/SnapShot/320x240/TL-0333.jpg": "placeholder",
 "https://cctv.cdn.goakamai.org/SnapShot/320x240/TL-0335.jpg": "placeholder",
 "https://cctv.cdn.goakamai.org/SnapShot/320x240/TL-0340.jpg": "placeholder",

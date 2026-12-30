@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-29T19:59:54Z",
+"checked_at": "2026-12-30T06:19:22Z",
 "cameras": 3636,
 "counts": {
-"placeholder": 853,
-"frozen": 21,
+"placeholder": 851,
+"frozen": 20,
 "offline": 12
 },
 "status": {
@@ -75,10 +75,6 @@
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SB_Westmore-Meyers_4188440_-8799370_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SB_Westmore-Meyers_4188440_-8799370_1_S.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SB_Westmore-Meyers_4188440_-8799370_1_W.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SB_York_4183290_-8792870_1_E.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SB_York_4183290_-8792870_1_N.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SB_York_4183290_-8792870_1_S.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SB_York_4183290_-8792870_1_W.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SWB_Old-Plank_4179200_-8811820_1_E.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SWB_Old-Plank_4179200_-8811820_1_N.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-DUPAGECOUNTY_1_DuPage_SWB_Old-Plank_4179200_-8811820_1_S.jpg": "placeholder",
@@ -113,7 +109,6 @@
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SB_I-90_4186990_-8764490_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SB_I-94_4162060_-8757920_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SB_I-94_4171992_-8762446_4_NONE.jpg": "placeholder",
-"https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SB_IL-53-Local_4205130_-8802969_1_NONE.jpg": "frozen",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SB_IL-53-Local_4205710_-8802914_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SEB_I-90_4197644_-8777364_1_NONE.jpg": "placeholder",
 "https://cctv.travelmidwest.com/snapshots/IL-IDOTD1_1_Cook_SWB_I-55_4177090_-8784509_1_NONE.jpg": "frozen",
@@ -871,6 +866,8 @@
 "https://www.lakecountypassage.com/snapshots/Rollins_@_Wilson_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/Rollins_@_Wilson_cctv_South_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/Rollins_@_Wilson_cctv_West_Leg.jpg": "placeholder",
+"https://www.lakecountypassage.com/snapshots/Russell_@_Trumpet_(Cell)_cctv_East_Leg.jpg": "placeholder",
+"https://www.lakecountypassage.com/snapshots/Russell_@_Trumpet_(Cell)_cctv_West_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_Grand_(Wireless)_cctv_East_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_Grand_(Wireless)_cctv_North_Leg.jpg": "placeholder",
 "https://www.lakecountypassage.com/snapshots/US_12_@_Grand_(Wireless)_cctv_South_Leg.jpg": "placeholder",
