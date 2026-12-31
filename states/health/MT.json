@@ -1,6 +1,16 @@
 {
-"checked_at": "2026-12-30T14:25:20Z",
+"checked_at": "2026-12-31T06:20:28Z",
 "cameras": 426,
-"counts": {},
-"status": {}
+"counts": {
+"frozen": 7
+},
+"status": {
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bull-Lake-628011-00-12-29-2026-9-45-2.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bull-Lake-628011-01-12-29-2026-9-45-2.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bull-Lake-628011-02-12-29-2026-9-45-2.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Ninemile-150005-00-12-29-2026-18-0-6.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Ninemile-150005-01-12-29-2026-18-0-6.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Ninemile-150005-02-12-29-2026-18-0-6.jpg": "frozen",
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Ninemile-150005-03-12-29-2026-18-15-5.jpg": "frozen"
+}
 }
