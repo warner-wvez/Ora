@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-31T06:18:33Z",
+"checked_at": "2026-12-31T14:33:09Z",
 "cameras": 583,
 "counts": {
 "frozen": 1,
-"offline": 7,
+"offline": 8,
 "placeholder": 9
 },
 "status": {
@@ -14,6 +14,7 @@
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K069SBC-04.jpg": "offline",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K069SBC-52.jpg": "offline",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/K069SBIPC-66.jpg": "offline",
+"https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M035NBC-11.jpg": "offline",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/M070EBC-51A-LQ.jpg": "offline",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/PTCCTV0021-LQ.jpg": "placeholder",
 "https://www.kcscout.net/TransSuite.VCS.CameraSnapshots/PTCCTV0022-LQ.jpg": "placeholder",

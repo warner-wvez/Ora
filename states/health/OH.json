@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-31T06:24:20Z",
+"checked_at": "2026-12-31T14:38:36Z",
 "cameras": 1120,
 "counts": {
 "frozen": 19,
-"offline": 4
+"offline": 2
 },
 "status": {
 "https://itscameras.dot.state.oh.us/images/CLE/CLE173-L.jpg": "frozen",
@@ -19,9 +19,7 @@
 "https://itscameras.dot.state.oh.us/images/artimis/SR-28_at_I-275_NB.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CLE/CCTV3135.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/CMH/CCTV2191.jpg": "frozen",
-"https://itscameras.dot.state.oh.us:443/images/CMH/CCTV2237.jpg": "offline",
 "https://itscameras.dot.state.oh.us:443/images/D01/D01HQ.jpg": "frozen",
-"https://itscameras.dot.state.oh.us:443/images/D01/I-75_at_US-30.jpg": "offline",
 "https://itscameras.dot.state.oh.us:443/images/D03/D03-033.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D09/d09-007.jpg": "frozen",
 "https://itscameras.dot.state.oh.us:443/images/D09/d09-008.jpg": "frozen",
