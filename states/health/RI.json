@@ -1,17 +1,14 @@
 {
-"checked_at": "2026-12-30T14:32:14Z",
+"checked_at": "2026-12-31T00:38:20Z",
 "cameras": 135,
 "counts": {
 "frozen": 7,
 "offline": 4,
-"placeholder": 8
+"placeholder": 5
 },
 "status": {
-"https://www.dot.ri.gov/img/travel/camimages/1-07%20Rt%201%20S%20%40%20Government%20Center.jpg": "placeholder",
+"https://www.dot.ri.gov/img/travel/camimages/1-03%20Rt%201%20N%20%40%20Rt%20403%20Devils%20Foot%20Road.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/138_32.9_W_CAM%20Admiral%20Kalbfus%20at%20Halsey%20St.jpg": "placeholder",
-"https://www.dot.ri.gov/img/travel/camimages/138_34.4_W_CAM%20Rt%20114%20%40%20Rt%20138.jpg": "placeholder",
-"https://www.dot.ri.gov/img/travel/camimages/138_34.8_E_CAM%20Rt%20138%20%40%20Rt%20214.jpg": "placeholder",
-"https://www.dot.ri.gov/img/travel/camimages/138_35.3_E_CAM%20Rt%20138%20%40%20Rt%20138A.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/195-0%20I-195%20E%20%40%20Point%20St.jpg": "frozen",
 "https://www.dot.ri.gov/img/travel/camimages/195-1%20I-195%20W%20Split%20%40%20I-95.jpg": "frozen",
 "https://www.dot.ri.gov/img/travel/camimages/195-2%20I-195%20E%20%40%20India%20St.jpg": "frozen",

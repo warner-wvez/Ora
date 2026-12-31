@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-30T14:20:25Z",
+"checked_at": "2026-12-30T23:40:47Z",
 "cameras": 1207,
 "counts": {
 "frozen": 6,
-"placeholder": 6
+"placeholder": 5
 },
 "status": {
 "https://cocam.carsprogram.org/Cellular/001E00000CAM2POR-E.jpg": "frozen",
@@ -14,9 +14,8 @@
 "https://cocam.carsprogram.org/Cellular/550N08795CAM1RHS-S.jpg": "frozen",
 "https://cocam.carsprogram.org/Snapshots/025S25505CAM1RP1.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/036E05005CAM1RHS.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/070E41985CAM1RHS.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/083N05425CAM1NEC.flv.png": "placeholder",
 "https://cocam.carsprogram.org/Snapshots/085N20530CAM1NEC.flv.png": "placeholder",
-"https://cocam.carsprogram.org/Snapshots/470E01250CAM1MED.flv.png": "placeholder"
+"https://cocam.carsprogram.org/Snapshots/121N02065CAM1NEC.flv.png": "placeholder"
 }
 }

@@ -1,33 +1,34 @@
 {
-"checked_at": "2026-12-16T17:25:42Z",
+"checked_at": "2026-12-30T23:49:33Z",
 "cameras": 730,
 "counts": {
-"placeholder": 24
+"placeholder": 25
 },
 "status": {
-"https://511.idaho.gov/map/Cctv/600": "placeholder",
-"https://511.idaho.gov/map/Cctv/601": "placeholder",
-"https://511.idaho.gov/map/Cctv/602": "placeholder",
+"https://511.idaho.gov/map/Cctv/1237": "placeholder",
+"https://511.idaho.gov/map/Cctv/477": "placeholder",
+"https://511.idaho.gov/map/Cctv/478": "placeholder",
 "https://511.idaho.gov/map/Cctv/612": "placeholder",
 "https://511.idaho.gov/map/Cctv/613": "placeholder",
 "https://511.idaho.gov/map/Cctv/614": "placeholder",
 "https://511.idaho.gov/map/Cctv/666": "placeholder",
-"https://511.idaho.gov/map/Cctv/667": "placeholder",
-"https://511.idaho.gov/map/Cctv/668": "placeholder",
 "https://511.idaho.gov/map/Cctv/669": "placeholder",
 "https://511.idaho.gov/map/Cctv/672": "placeholder",
-"https://511.idaho.gov/map/Cctv/673": "placeholder",
+"https://511.idaho.gov/map/Cctv/674": "placeholder",
+"https://511.idaho.gov/map/Cctv/676": "placeholder",
 "https://511.idaho.gov/map/Cctv/677": "placeholder",
 "https://511.idaho.gov/map/Cctv/678": "placeholder",
 "https://511.idaho.gov/map/Cctv/679": "placeholder",
+"https://511.idaho.gov/map/Cctv/681": "placeholder",
 "https://511.idaho.gov/map/Cctv/682": "placeholder",
+"https://511.idaho.gov/map/Cctv/683": "placeholder",
 "https://511.idaho.gov/map/Cctv/684": "placeholder",
-"https://511.idaho.gov/map/Cctv/687": "placeholder",
-"https://511.idaho.gov/map/Cctv/688": "placeholder",
+"https://511.idaho.gov/map/Cctv/686": "placeholder",
+"https://511.idaho.gov/map/Cctv/691": "placeholder",
+"https://511.idaho.gov/map/Cctv/692": "placeholder",
 "https://511.idaho.gov/map/Cctv/695": "placeholder",
-"https://511.idaho.gov/map/Cctv/791": "placeholder",
-"https://511.idaho.gov/map/Cctv/875": "placeholder",
-"https://511.idaho.gov/map/Cctv/876": "placeholder",
-"https://511.idaho.gov/map/Cctv/877": "placeholder"
+"https://511.idaho.gov/map/Cctv/696": "placeholder",
+"https://511.idaho.gov/map/Cctv/736": "placeholder",
+"https://511.idaho.gov/map/Cctv/791": "placeholder"
 }
 }
