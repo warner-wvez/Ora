@@ -1,18 +1,12 @@
 {
-"checked_at": "2026-12-31T14:35:03Z",
-"cameras": 426,
+"checked_at": "2026-12-31T23:50:48Z",
+"cameras": 423,
 "counts": {
-"frozen": 9
+"frozen": 3
 },
 "status": {
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bull-Lake-628011-00-12-29-2026-9-45-2.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bull-Lake-628011-01-12-29-2026-9-45-2.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/Bull-Lake-628011-02-12-29-2026-9-45-2.jpg": "frozen",
 "https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/St.-Regis-150012-00-12-30-2026-6-45-1.jpg": "frozen",
 "https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/St.-Regis-150012-01-12-30-2026-6-45-1.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/St.-Regis-150012-02-12-30-2026-6-45-1.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/West-Glacier-628014-00-12-30-2026-4-15-1.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/West-Glacier-628014-01-12-30-2026-4-30-3.jpg": "frozen",
-"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/West-Glacier-628014-02-12-30-2026-4-15-1.jpg": "frozen"
+"https://mdt.mt.gov/other/WebAppData/External/RRS/RWIS/St.-Regis-150012-02-12-30-2026-6-45-1.jpg": "frozen"
 }
 }

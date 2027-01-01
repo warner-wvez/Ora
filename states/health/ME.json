@@ -1,9 +1,9 @@
 {
-"checked_at": "2026-12-30T23:52:30Z",
+"checked_at": "2026-12-31T23:48:52Z",
 "cameras": 159,
 "counts": {
 "frozen": 1,
-"placeholder": 58
+"placeholder": 57
 },
 "status": {
 "https://www.maineturnpike.com/cameras/Andro_River.jpg": "frozen",
@@ -44,6 +44,7 @@
 "https://www.newengland511.org/map/Cctv/2242": "placeholder",
 "https://www.newengland511.org/map/Cctv/2249": "placeholder",
 "https://www.newengland511.org/map/Cctv/2251": "placeholder",
+"https://www.newengland511.org/map/Cctv/2253": "placeholder",
 "https://www.newengland511.org/map/Cctv/2257": "placeholder",
 "https://www.newengland511.org/map/Cctv/2258": "placeholder",
 "https://www.newengland511.org/map/Cctv/2263": "placeholder",
@@ -58,12 +59,10 @@
 "https://www.newengland511.org/map/Cctv/2288": "placeholder",
 "https://www.newengland511.org/map/Cctv/2290": "placeholder",
 "https://www.newengland511.org/map/Cctv/2304": "placeholder",
-"https://www.newengland511.org/map/Cctv/2315": "placeholder",
 "https://www.newengland511.org/map/Cctv/2316": "placeholder",
 "https://www.newengland511.org/map/Cctv/2320": "placeholder",
 "https://www.newengland511.org/map/Cctv/2321": "placeholder",
 "https://www.newengland511.org/map/Cctv/2323": "placeholder",
-"https://www.newengland511.org/map/Cctv/2324": "placeholder",
-"https://www.newengland511.org/map/Cctv/2330": "placeholder"
+"https://www.newengland511.org/map/Cctv/2324": "placeholder"
 }
 }

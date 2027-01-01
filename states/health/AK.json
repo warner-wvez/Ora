@@ -1,8 +1,8 @@
 {
-"checked_at": "2026-12-30T23:37:16Z",
+"checked_at": "2026-12-31T23:33:10Z",
 "cameras": 672,
 "counts": {
-"placeholder": 105
+"placeholder": 101
 },
 "status": {
 "https://511.alaska.gov/map/Cctv/1": "placeholder",
@@ -52,10 +52,6 @@
 "https://511.alaska.gov/map/Cctv/263": "placeholder",
 "https://511.alaska.gov/map/Cctv/264": "placeholder",
 "https://511.alaska.gov/map/Cctv/265": "placeholder",
-"https://511.alaska.gov/map/Cctv/269": "placeholder",
-"https://511.alaska.gov/map/Cctv/270": "placeholder",
-"https://511.alaska.gov/map/Cctv/275": "placeholder",
-"https://511.alaska.gov/map/Cctv/276": "placeholder",
 "https://511.alaska.gov/map/Cctv/285": "placeholder",
 "https://511.alaska.gov/map/Cctv/286": "placeholder",
 "https://511.alaska.gov/map/Cctv/287": "placeholder",
@@ -77,6 +73,7 @@
 "https://511.alaska.gov/map/Cctv/310": "placeholder",
 "https://511.alaska.gov/map/Cctv/311": "placeholder",
 "https://511.alaska.gov/map/Cctv/33": "placeholder",
+"https://511.alaska.gov/map/Cctv/34": "placeholder",
 "https://511.alaska.gov/map/Cctv/342": "placeholder",
 "https://511.alaska.gov/map/Cctv/374": "placeholder",
 "https://511.alaska.gov/map/Cctv/375": "placeholder",
@@ -91,7 +88,6 @@
 "https://511.alaska.gov/map/Cctv/4": "placeholder",
 "https://511.alaska.gov/map/Cctv/414": "placeholder",
 "https://511.alaska.gov/map/Cctv/415": "placeholder",
-"https://511.alaska.gov/map/Cctv/429": "placeholder",
 "https://511.alaska.gov/map/Cctv/452": "placeholder",
 "https://511.alaska.gov/map/Cctv/456": "placeholder",
 "https://511.alaska.gov/map/Cctv/473": "placeholder",

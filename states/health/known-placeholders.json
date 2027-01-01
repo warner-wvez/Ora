@@ -6823,5 +6823,15 @@
   "sha": "b82afdb6b18c1db1",
   "first_seen": "2026-12-31T14:45:23Z",
   "state": "WI"
+ },
+ "32433:04a7a3aa1483": {
+  "sha": "cdfb450929003bbb",
+  "first_seen": "2026-12-31T23:45:58Z",
+  "state": "ID"
+ },
+ "13096:a879511ab2c3": {
+  "sha": "e67dd01296eaeb40",
+  "first_seen": "2026-12-31T23:48:44Z",
+  "state": "LA"
  }
 }

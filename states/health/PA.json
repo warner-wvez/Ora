@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-31T00:38:14Z",
+"checked_at": "2026-12-31T23:59:20Z",
 "cameras": 1384,
 "counts": {
 "placeholder": 164
@@ -7,12 +7,12 @@
 "status": {
 "https://www.511pa.com/map/Cctv/4727": "placeholder",
 "https://www.511pa.com/map/Cctv/4732": "placeholder",
-"https://www.511pa.com/map/Cctv/4734": "placeholder",
 "https://www.511pa.com/map/Cctv/4798": "placeholder",
 "https://www.511pa.com/map/Cctv/4815": "placeholder",
 "https://www.511pa.com/map/Cctv/4826": "placeholder",
 "https://www.511pa.com/map/Cctv/4839": "placeholder",
 "https://www.511pa.com/map/Cctv/4875": "placeholder",
+"https://www.511pa.com/map/Cctv/4908": "placeholder",
 "https://www.511pa.com/map/Cctv/4947": "placeholder",
 "https://www.511pa.com/map/Cctv/4950": "placeholder",
 "https://www.511pa.com/map/Cctv/4954": "placeholder",
@@ -45,11 +45,9 @@
 "https://www.511pa.com/map/Cctv/5264": "placeholder",
 "https://www.511pa.com/map/Cctv/5283": "placeholder",
 "https://www.511pa.com/map/Cctv/5297": "placeholder",
-"https://www.511pa.com/map/Cctv/5326": "placeholder",
 "https://www.511pa.com/map/Cctv/5333": "placeholder",
 "https://www.511pa.com/map/Cctv/5345": "placeholder",
 "https://www.511pa.com/map/Cctv/5346": "placeholder",
-"https://www.511pa.com/map/Cctv/5354": "placeholder",
 "https://www.511pa.com/map/Cctv/5404": "placeholder",
 "https://www.511pa.com/map/Cctv/5405": "placeholder",
 "https://www.511pa.com/map/Cctv/5415": "placeholder",
@@ -63,6 +61,7 @@
 "https://www.511pa.com/map/Cctv/5535": "placeholder",
 "https://www.511pa.com/map/Cctv/5555": "placeholder",
 "https://www.511pa.com/map/Cctv/5556": "placeholder",
+"https://www.511pa.com/map/Cctv/5559": "placeholder",
 "https://www.511pa.com/map/Cctv/5595": "placeholder",
 "https://www.511pa.com/map/Cctv/5605": "placeholder",
 "https://www.511pa.com/map/Cctv/5607": "placeholder",
@@ -84,6 +83,7 @@
 "https://www.511pa.com/map/Cctv/5788": "placeholder",
 "https://www.511pa.com/map/Cctv/5791": "placeholder",
 "https://www.511pa.com/map/Cctv/5796": "placeholder",
+"https://www.511pa.com/map/Cctv/5801": "placeholder",
 "https://www.511pa.com/map/Cctv/5823": "placeholder",
 "https://www.511pa.com/map/Cctv/5837": "placeholder",
 "https://www.511pa.com/map/Cctv/5844": "placeholder",
@@ -95,6 +95,7 @@
 "https://www.511pa.com/map/Cctv/6014": "placeholder",
 "https://www.511pa.com/map/Cctv/6024": "placeholder",
 "https://www.511pa.com/map/Cctv/6032": "placeholder",
+"https://www.511pa.com/map/Cctv/6056": "placeholder",
 "https://www.511pa.com/map/Cctv/6079": "placeholder",
 "https://www.511pa.com/map/Cctv/6089": "placeholder",
 "https://www.511pa.com/map/Cctv/6112": "placeholder",
@@ -167,7 +168,6 @@
 "https://www.511pa.com/map/Cctv/6378": "placeholder",
 "https://www.511pa.com/map/Cctv/6379": "placeholder",
 "https://www.511pa.com/map/Cctv/6381": "placeholder",
-"https://www.511pa.com/map/Cctv/6382": "placeholder",
-"https://www.511pa.com/map/Cctv/6386": "placeholder"
+"https://www.511pa.com/map/Cctv/6382": "placeholder"
 }
 }
