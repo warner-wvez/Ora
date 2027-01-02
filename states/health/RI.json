@@ -1,12 +1,13 @@
 {
-"checked_at": "2027-01-02T06:14:55Z",
+"checked_at": "2027-01-02T13:52:09Z",
 "cameras": 135,
 "counts": {
 "frozen": 7,
 "offline": 5,
-"placeholder": 3
+"placeholder": 5
 },
 "status": {
+"https://www.dot.ri.gov/img/travel/camimages/1-07%20Rt%201%20S%20%40%20Government%20Center.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/138_32.9_W_CAM%20Admiral%20Kalbfus%20at%20Halsey%20St.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/195-0%20I-195%20E%20%40%20Point%20St.jpg": "frozen",
 "https://www.dot.ri.gov/img/travel/camimages/195-1%20I-195%20W%20Split%20%40%20I-95.jpg": "frozen",
@@ -17,10 +18,11 @@
 "https://www.dot.ri.gov/img/travel/camimages/195-8%20I-195%20W%20%40%20Mass%20State%20Line.jpg": "frozen",
 "https://www.dot.ri.gov/img/travel/camimages/295_01.2_M_CAM%20Exit%201B%20-%20Rt%202.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/295_12.0_S_CAM%20Exit%2012A%20-%20Rt%2044.jpg": "placeholder",
-"https://www.dot.ri.gov/img/travel/camimages/295_16.2_S_CAM%20Rt%20116.jpg": "offline",
+"https://www.dot.ri.gov/img/travel/camimages/295_16.2_S_CAM%20Rt%20116.jpg": "placeholder",
 "https://www.dot.ri.gov/img/travel/camimages/4_04.6_S_CAM%20Exit%205%20-%20Rt%20102%20DMS.jpg": "offline",
 "https://www.dot.ri.gov/img/travel/camimages/95_34.4_S_CAM%20-%20Detriot%20Ave.jpg": "offline",
 "https://www.dot.ri.gov/img/travel/camimages/95_42.0_S_CAM%20-%20Central%20Ave.jpg": "offline",
-"https://www.dot.ri.gov/img/travel/camimages/Rt%20114%20%40%20Mink%20St%20DMS%20and%20Camera.jpg": "offline"
+"https://www.dot.ri.gov/img/travel/camimages/Rt%20114%20%40%20Mink%20St%20DMS%20and%20Camera.jpg": "offline",
+"https://www.dot.ri.gov/img/travel/camimages/Rt%205%20%40%20Rt%20113.jpg": "offline"
 }
 }
